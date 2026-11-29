@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:27:39+00:00",
+ "updated": "2026-11-29T07:57:56+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,49 @@
   }
  ],
  "items": [
+  {
+   "title": "2026 Gave Agents Write Access. 2027 Has to Check What They Write.",
+   "url": "https://blog.dataengineerthings.org/2026-gave-agents-write-access-2027-has-to-check-what-they-write-48165cfbf3e7?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-11-28T15:05:44+00:00",
+   "snippet": "Governance, multi-agent systems and agentic commerce all lead to one question data teams know well: what did this change just do to the data? At Data + AI Summit this year, agents were the topic everywhere I turned. Agents that write SQL. Agents that build…",
+   "topics": [
+    "SQL",
+    "Architecture",
+    "AI"
+   ]
+  },
+  {
+   "title": "The tools I’d drop from a 2027 data platform, and what replaced them",
+   "url": "https://blog.dataengineerthings.org/the-tools-id-drop-from-a-2027-data-platform-and-what-replaced-them-822959480de3?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-11-28T15:05:10+00:00",
+   "snippet": "Four swaps real teams made, what each one cost them, and the orchestrator I expected to replace and kept. Continue reading on Data Engineer Things »",
+   "topics": [
+    "Airflow",
+    "Architecture"
+   ]
+  },
+  {
+   "title": "Partitioning vs Clustering in BigQuery: Can your Interview Answer handle a Late Claim?",
+   "url": "https://blog.dataengineerthings.org/partitioning-vs-clustering-in-bigquery-can-your-interview-answer-handle-a-late-claim-5a54d3d8c9c3?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-11-28T15:04:29+00:00",
+   "snippet": "Weak, adequate, and strong answers, using a practical healthcare example Continue reading on Data Engineer Things »",
+   "topics": [
+    "SQL"
+   ]
+  },
+  {
+   "title": "Contracts only where they matter",
+   "url": "https://blog.dataengineerthings.org/contracts-only-where-they-matter-2fa65be16bdb?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-11-28T15:04:04+00:00",
+   "snippet": "Governance as code, part 3. Data contracts at the two places data changes hands, a gate that checks them before anything loads, and the… Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture"
+   ]
+  },
   {
    "title": "Lessons from Getting an SPCS Native App onto the Snowflake Marketplace",
    "url": "https://medium.com/snowflake/lessons-from-getting-an-spcs-native-app-onto-the-snowflake-marketplace-6b1d1426d70c?source=rss----34b6daafc07---4",
@@ -270,48 +313,11 @@
    ]
   },
   {
-   "title": "One Silver Row Changed. Which Gold Totals Must Change?",
-   "url": "https://blog.dataengineerthings.org/one-silver-row-changed-which-gold-totals-must-change-3430ba3db6f3?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-18T18:26:25+00:00",
-   "snippet": "Why the old group is the one we forget, and four ways to repair Gold totals, each checked against a full rebuild. Continue reading on Data Engineer Things »",
-   "topics": []
-  },
-  {
    "title": "AI Is Only as Powerful as the Data Behind It: Making Trading Data AI-Ready",
    "url": "https://medium.com/snowflake/ai-is-only-as-powerful-as-the-data-behind-it-making-trading-data-ai-ready-9e17ab128829?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
    "date": "2026-11-18T18:01:05+00:00",
    "snippet": "By Andrew Ralich, CEO, oneZero Financial Systems There is a lot of discussion today about what artificial intelligence will mean for financial markets. In an industry where, in the modern era, written communications are mandated to conclude “past performance…",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Silver Already Keeps History. Why Is Gold Building It Again?",
-   "url": "https://blog.dataengineerthings.org/silver-already-keeps-history-why-is-gold-building-it-again-449a8c21a49d?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-17T16:22:39+00:00",
-   "snippet": "When Gold should carry Silver’s history, when it needs its own, and how a refresh can write the same past twice. Continue reading on Data Engineer Things »",
-   "topics": []
-  },
-  {
-   "title": "Streaming to Iceberg: Kafka Connect vs Flink",
-   "url": "https://blog.dataengineerthings.org/streaming-to-iceberg-kafka-connect-vs-flink-218fd71132ee?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-17T16:22:22+00:00",
-   "snippet": "Photo by Harry Tran on Unsplash All Data engineers have to do data ingestion, which is a process of collecting, importing, and moving raw data from diverse sources into a central storage or processing platform. Now, i’m talking about moving data from…",
-   "topics": [
-    "Architecture",
-    "AI"
-   ]
-  },
-  {
-   "title": "AI Agents Made Building Easy. Judgement Is the New Portfolio",
-   "url": "https://blog.dataengineerthings.org/when-ai-agents-do-the-coding-side-projects-must-prove-judgement-976e2fc1c8f2?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-17T16:22:14+00:00",
-   "snippet": "What Anthropic’s October workforce data and real shipping pressure tell early-career developers told to “build a startup.” Continue reading on Data Engineer Things »",
    "topics": [
     "AI"
    ]
