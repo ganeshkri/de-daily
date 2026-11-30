@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:57:56+00:00",
+ "updated": "2026-11-30T09:00:03+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Data Engineering Weekly #298",
+   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
+   "source": "Data Engineering Weekly",
+   "date": "2026-11-30T04:30:06+00:00",
+   "snippet": "The Weekly Data Engineering Newsletter",
+   "topics": []
+  },
   {
    "title": "2026 Gave Agents Write Access. 2027 Has to Check What They Write.",
    "url": "https://blog.dataengineerthings.org/2026-gave-agents-write-access-2027-has-to-check-what-they-write-48165cfbf3e7?source=rss----f2ba5b8f6eb3---4",
@@ -894,14 +902,6 @@
    "source": "Data Engineering Weekly",
    "date": "2026-08-26T14:29:30+00:00",
    "snippet": "The write side of the ontology conversation: named actions, business rules, and write-back to the systems of record — a pattern already running at enterprise scale.",
-   "topics": []
-  },
-  {
-   "title": "Data Engineering Weekly #284",
-   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-284",
-   "source": "Data Engineering Weekly",
-   "date": "2026-08-24T02:04:48+00:00",
-   "snippet": "The Weekly Data Engineering Newsletter",
    "topics": []
   },
   {
