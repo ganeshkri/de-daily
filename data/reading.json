@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:00:03+00:00",
+ "updated": "2026-12-01T16:39:42+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,85 @@
   }
  ],
  "items": [
+  {
+   "title": "6 Best Voice Isolation APIs and Models for Developers Building AI Agents (2026, Tested)",
+   "url": "https://blog.dataengineerthings.org/6-best-voice-isolation-apis-and-models-for-developers-building-ai-agents-2026-tested-8c63d22cfc4f?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-01T16:06:53+00:00",
+   "snippet": "Pricing checked on November 16, 2026. Your voice agent doesn’t fail because of noise. It fails because of a second voice. Speech-to-text got very good at traffic, keyboards and air conditioning. It still has no idea which human it is supposed to listen to.…",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "How to Build a Voice AI Agent in 2026–2027: Pipecat vs LiveKit vs Vapi (Step-by-Step)",
+   "url": "https://blog.dataengineerthings.org/how-to-build-a-voice-ai-agent-in-2026-2027-pipecat-vs-livekit-vs-vapi-step-by-step-279779b6fa7b?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-01T16:06:25+00:00",
+   "snippet": "Your voice agent works in the demo. Then a real customer calls from an open-plan office. The agent hears the caller. It also hears the colleague two desks away. It answers both, stops mid-sentence, and the call goes sideways. If you’re: building your first…",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "Your Map is Lying to You: 5 SQL Checks for Bad Coordinates in Snowflake",
+   "url": "https://medium.com/snowflake/your-map-is-lying-to-you-5-sql-checks-for-bad-coordinates-in-snowflake-25165b0505c0?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-01T15:01:04+00:00",
+   "snippet": "Five quick SQL checks that show whether the latitude and longitude in your warehouse can be trusted. A table with a latitude and longitude on every row looks finished. The columns are full, the map renders, the dashboards load. But a coordinate can be present…",
+   "topics": [
+    "Snowflake",
+    "SQL"
+   ]
+  },
+  {
+   "title": "Find the Golden Jaffle: Advent of dbt starts today",
+   "url": "https://docs.getdbt.com/blog/advent-of-dbt",
+   "source": "dbt Developer Blog",
+   "date": "2026-12-01T00:00:00+00:00",
+   "snippet": "Twelve weekday puzzles from December 1 to 16, on what's new in the dbt world, built on dbt v2. One growing dbt project on your laptop, and a very old recipe. Day 1 is open.",
+   "topics": [
+    "dbt"
+   ]
+  },
+  {
+   "title": "The Fast and the Spurious: Taming Semantic Drift",
+   "url": "https://medium.com/snowflake/the-fast-and-the-spurious-taming-semantic-drift-a09a0a66735d?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-11-30T22:01:01+00:00",
+   "snippet": "Photo by Robert Stump on Unsplash Here’s an email you’d never want to receive, let alone have your boss copied on: Yikes! The VP of Sales is right to be mad. The semantic model that produced these numbers was thoroughly and laboriously tested with help from…",
+   "topics": []
+  },
+  {
+   "title": "Stop Building One Pipeline Per Table: A Practical Guide to Metadata-Driven ETL",
+   "url": "https://blog.dataengineerthings.org/stop-building-one-pipeline-per-table-a-practical-guide-to-metadata-driven-etl-7089e166568d?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-11-30T21:12:48+00:00",
+   "snippet": "The architecture, the control tables and the trade-offs I wish someone had shown me before I hand-built my fortieth copy of the same… Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "We Sized Our Platforms for People Who Go Home at Night",
+   "url": "https://medium.com/snowflake/we-sized-our-platforms-for-people-who-go-home-at-night-aab221d108bc?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-11-30T20:01:02+00:00",
+   "snippet": "Agents don't sleep, don't wait for a dashboard to load, and don't notice the bill. What that does to warehouses, catalogs, and budgets, according to the vendors who are now building for it. Part 2 of the series “The Next Bottleneck”. Empty desks at 2am on one…",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "“Snowflake Registry” Means Three Different Things. Here’s the One That Changes How You Ship Models.",
+   "url": "https://medium.com/snowflake/snowflake-registry-means-three-different-things-heres-the-one-that-changes-how-you-ship-models-6b992922e25a?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-11-30T18:14:18+00:00",
+   "snippet": "A practitioner’s guide to the Snowflake Model Registry: what it is, who it’s for, and where it fits. Lately I keep hearing “we should put it in the Snowflake registry” in meetings. Then I realize half the room means something different. Snowflake actually has…",
+   "topics": [
+    "Snowflake"
+   ]
+  },
   {
    "title": "Data Engineering Weekly #298",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
@@ -228,26 +307,6 @@
    ]
   },
   {
-   "title": "Your Data Diff Is Lying: 6 Traps When Comparing a Table Before and After a Change",
-   "url": "https://blog.dataengineerthings.org/your-data-diff-is-lying-6-traps-when-comparing-a-table-before-and-after-a-change-f1f072b3bb36?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-23T16:14:23+00:00",
-   "snippet": "What I learned trying to break my own table-diff tool on Databricks, with plain SQL to avoid each trap Image by the author Before a change ships, you want to know what it will do to a table. How many rows will be added, removed or changed? The usual answer is…",
-   "topics": [
-    "SQL"
-   ]
-  },
-  {
-   "title": "How I Processed 1 Billion Events a Day for About $3",
-   "url": "https://blog.dataengineerthings.org/how-i-processed-1-billion-events-a-day-for-about-3-0909386d824f?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-23T16:14:00+00:00",
-   "snippet": "I did not believe the numbers, so I ran the whole test again. For more than 12 years I have worked with various data pipelines, and my cloud bills for processing event streams have run to hundreds of dollars, sometimes even thousands. This came out at about…",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
    "title": "Data Engineering Weekly #297",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-297",
    "source": "Data Engineering Weekly",
@@ -266,66 +325,11 @@
    ]
   },
   {
-   "title": "Build a Real-Time Kinesis-to-Snowflake Iceberg Pipeline with Snowpipe Streaming High-Performance…",
-   "url": "https://medium.com/snowflake/build-a-real-time-kinesis-to-snowflake-iceberg-pipeline-with-snowpipe-streaming-high-performance-dd44dc9b7ce5?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-20T15:01:01+00:00",
-   "snippet": "Build a Real-Time Kinesis-to-Snowflake Iceberg Pipeline with Snowpipe Streaming High-Performance SDK Key Contributor: Nithyashree Alwarsamy, Senior Partner Solutions Architect, AWS Snowflake’s new Snowpipe Streaming High-Performance Architecture pairs with a…",
-   "topics": [
-    "Snowflake",
-    "Architecture"
-   ]
-  },
-  {
-   "title": "Do You Still Need Airflow for Snowflake Pipelines? An Honest Answer From Someone Who’s Run Both",
-   "url": "https://medium.com/snowflake/do-you-still-need-airflow-for-snowflake-pipelines-an-honest-answer-from-someone-whos-run-both-0e8d4a5a9036?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-20T01:56:59+00:00",
-   "snippet": "Snowflake task graphs just grew up. That doesn’t mean your DAGs are obsolete. Apache Airflow and Snowflake Graph Every time Snowflake ships a new orchestration feature, I see the same post on my feed: “Airflow is dead.” I don’t buy it. But I also don’t buy…",
-   "topics": [
-    "Snowflake",
-    "Airflow",
-    "Architecture"
-   ]
-  },
-  {
-   "title": "Snowflake Is Moving the Database Boundary: Why Postgres, OpenFlow, and Agents Matter More Together",
-   "url": "https://medium.com/snowflake/snowflake-is-moving-the-database-boundary-why-postgres-openflow-and-agents-matter-more-together-a2331da1a745?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-19T15:01:04+00:00",
-   "snippet": "These views are my own, not those of my employer. Continue reading on Snowflake Builders Blog: Data Engineers, App Developers, AI, & Data Science »",
-   "topics": [
-    "Snowflake",
-    "AI"
-   ]
-  },
-  {
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
    "url": "https://www.dataengineeringweekly.com/p/thoughts-on-verification-engineering",
    "source": "Data Engineering Weekly",
    "date": "2026-11-18T21:59:55+00:00",
    "snippet": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Interesting Pattern for Medium Scale Data Sharing for Analytical Workloads",
-   "url": "https://blog.dataengineerthings.org/interesting-pattern-for-medium-scale-data-sharing-for-analytical-workloads-cea86b73e236?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-18T18:26:33+00:00",
-   "snippet": "For the past year, I have been working as a Landing Zone Engineer, primarily responsible for scoping, designing, and maintaining landing zones for our data platform, along with building Data & AI assets. Different source systems require different approaches…",
-   "topics": [
-    "Architecture",
-    "AI"
-   ]
-  },
-  {
-   "title": "AI Is Only as Powerful as the Data Behind It: Making Trading Data AI-Ready",
-   "url": "https://medium.com/snowflake/ai-is-only-as-powerful-as-the-data-behind-it-making-trading-data-ai-ready-9e17ab128829?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-18T18:01:05+00:00",
-   "snippet": "By Andrew Ralich, CEO, oneZero Financial Systems There is a lot of discussion today about what artificial intelligence will mean for financial markets. In an industry where, in the modern era, written communications are mandated to conclude “past performance…",
    "topics": [
     "AI"
    ]
@@ -936,14 +940,6 @@
    "source": "Joe Reis",
    "date": "2026-08-09T14:30:36+00:00",
    "snippet": "The Weekend Windup #41 - Cool reads, events, links, and more",
-   "topics": []
-  },
-  {
-   "title": "The Post-Literate Engineer",
-   "url": "https://joereis.substack.com/p/the-post-literate-engineer",
-   "source": "Joe Reis",
-   "date": "2026-08-02T15:49:35+00:00",
-   "snippet": "The Weekend Windup #40 - Cool reads, events, links, and more",
    "topics": []
   }
  ]
