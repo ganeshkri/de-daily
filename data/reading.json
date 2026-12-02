@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:39:42+00:00",
+ "updated": "2026-12-02T22:03:23+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,49 @@
   }
  ],
  "items": [
+  {
+   "title": "Python Without the GIL: Snowflake Supports Free-Threaded Python 3.14t (Public Preview)",
+   "url": "https://medium.com/snowflake/python-without-the-gil-snowflake-supports-free-threaded-python-3-14t-public-preview-405503ebe130?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-02T18:54:00+00:00",
+   "snippet": "Photo by FlyD on Unsplash Python 3.14 ships a free-threaded runtime, 3.14t, without the Global Interpreter Lock. Snowflake now offers it as a runtime for Python UDFs, UDTFs, UDAFs, and stored procedures. Your Python code runs in parallel across available…",
+   "topics": [
+    "Snowflake",
+    "Python"
+   ]
+  },
+  {
+   "title": "Your Stakeholders Don’t Need Real-Time (And What They Actually Ask For)",
+   "url": "https://blog.dataengineerthings.org/your-stakeholders-dont-need-real-time-2e815b9d73f1?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-02T18:36:29+00:00",
+   "snippet": "What “real-time” usually means once you ask a second question, what continuous pipelines cost when it was never needed, and a micro-batch… Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "8 Ways to Cut Your Cloud Data Costs",
+   "url": "https://blog.dataengineerthings.org/8-ways-to-cut-your-cloud-data-costs-695fb2d1188a?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-02T18:35:58+00:00",
+   "snippet": "An 8-step guide to lowering costs by planning properly, consolidating tools, tuning compute, and reducing storage spend. Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture",
+    "AI"
+   ]
+  },
+  {
+   "title": "Snowflake Openflow and Semantic Views: User Group Notes",
+   "url": "https://medium.com/snowflake/snowflake-openflow-and-semantic-views-user-group-notes-ec3261a6747f?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-01T20:01:01+00:00",
+   "snippet": "On 25 November, the Netherlands Snowflake User Group met at adesso. The theme was “From Data Foundation to Agentic AI on Snowflake”. Two sessions, two real cases, one argument: AI is only as good as the foundation under it. I’ll skip the recap of the evening…",
+   "topics": [
+    "Snowflake",
+    "AI"
+   ]
+  },
   {
    "title": "6 Best Voice Isolation APIs and Models for Developers Building AI Agents (2026, Tested)",
    "url": "https://blog.dataengineerthings.org/6-best-voice-isolation-apis-and-models-for-developers-building-ai-agents-2026-tested-8c63d22cfc4f?source=rss----f2ba5b8f6eb3---4",
@@ -243,16 +286,6 @@
    "topics": []
   },
   {
-   "title": "We Underestimated Microsoft Fabric CU Consumption. Here’s Where It Went",
-   "url": "https://blog.dataengineerthings.org/we-underestimated-microsoft-fabric-cu-consumption-heres-where-it-went-9b75078c467e?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-24T18:45:20+00:00",
-   "snippet": "A lakehouse that looked fine on paper, where the capacity units actually went and the five questions I ask now before I size anything. Continue reading on Data Engineer Things »",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
    "title": "Evaluating AI Systems in Production on Snowflake",
    "url": "https://medium.com/snowflake/evaluating-ai-systems-in-production-on-snowflake-6fdac4f33988?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
@@ -285,44 +318,12 @@
    "topics": []
   },
   {
-   "title": "My Automation Saw the Broken Pipeline. It Didn’t See the Decision.",
-   "url": "https://medium.com/snowflake/my-automation-saw-the-broken-pipeline-it-didnt-see-the-decision-98dda7af4f6e?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-23T19:12:37+00:00",
-   "snippet": "AI is single-player by default. Incidents aren’t. Here’s the room I built so people and agents could work on an incident together, and the guardrails that keep agents from shipping alone. Multi-player, Multi-agent on Snowflake It’s 6:30 in the morning and the…",
-   "topics": [
-    "Snowflake",
-    "Architecture",
-    "AI"
-   ]
-  },
-  {
-   "title": "What the f*** is a semantic layer?",
-   "url": "https://blog.dataengineerthings.org/what-the-f-is-a-semantic-layer-01aba6f7e964?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-23T16:16:28+00:00",
-   "snippet": "Is it just an add-on to your data platform? Continue reading on Data Engineer Things »",
-   "topics": [
-    "dbt"
-   ]
-  },
-  {
    "title": "Data Engineering Weekly #297",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-297",
    "source": "Data Engineering Weekly",
    "date": "2026-11-23T03:27:26+00:00",
    "snippet": "The Weekly Data Engineering Newsletter",
    "topics": []
-  },
-  {
-   "title": "The Cape Fits: What Being a Snowflake Data Superhero Offers, and Teaches",
-   "url": "https://medium.com/snowflake/the-cape-fits-what-being-a-snowflake-data-superhero-offers-and-teaches-8f719a1e302c?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-20T18:01:05+00:00",
-   "snippet": "It started with a message Some time ago, a professional I had never met wrote to me. He said that reading my articles and LinkedIn posts had made complex topics feel simple and helped him find the confidence to switch careers. That message taught me something…",
-   "topics": [
-    "Snowflake"
-   ]
   },
   {
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
