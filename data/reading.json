@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:03:23+00:00",
+ "updated": "2026-12-04T01:29:25+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,42 @@
   }
  ],
  "items": [
+  {
+   "title": "The landing zone, from a partner’s upload to the warehouse",
+   "url": "https://blog.dataengineerthings.org/the-landing-zone-from-a-partners-upload-to-the-warehouse-8acaff08b591?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-03T13:02:15+00:00",
+   "snippet": "Governance as code, part 4. Where a partner’s file goes, who can touch it, how one upload runs the pipeline, and what happens when a… Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "If You’re Learning Apache Spark from Scratch, Learn These 5 Things First",
+   "url": "https://blog.dataengineerthings.org/if-youre-learning-apache-spark-from-scratch-learn-these-5-things-first-5d34d3300fb9?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-03T13:01:45+00:00",
+   "snippet": "Everything else is built from here. Continue reading on Data Engineer Things »",
+   "topics": []
+  },
+  {
+   "title": "“The Data Is Wrong”: Four Steps to Build Trust in Your Data",
+   "url": "https://blog.dataengineerthings.org/the-data-is-wrong-four-steps-to-build-trust-in-your-data-114f8df41c6c?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-03T04:07:11+00:00",
+   "snippet": "Bad news doesn’t age well, and neither does bad data. Continue reading on Data Engineer Things »",
+   "topics": []
+  },
+  {
+   "title": "An Idiot’s Guide to UDFs and UDTFs in Spark",
+   "url": "https://blog.dataengineerthings.org/an-idiots-guide-to-udfs-and-udtfs-in-spark-64c1ada93828?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-03T04:06:38+00:00",
+   "snippet": "An Idiot’s Guide to UDFs and UDTFs in Apache Spark Warming into it I’ve written about Python UDFs a few times now, and every one of those posts has been about speed/performance. In this post I want to take a step back and answer which kind of function you…",
+   "topics": [
+    "Python"
+   ]
+  },
   {
    "title": "Python Without the GIL: Snowflake Supports Free-Threaded Python 3.14t (Public Preview)",
    "url": "https://medium.com/snowflake/python-without-the-gil-snowflake-supports-free-threaded-python-3-14t-public-preview-405503ebe130?source=rss----34b6daafc07---4",
@@ -215,37 +251,6 @@
    ]
   },
   {
-   "title": "The tools I’d drop from a 2027 data platform, and what replaced them",
-   "url": "https://blog.dataengineerthings.org/the-tools-id-drop-from-a-2027-data-platform-and-what-replaced-them-822959480de3?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-28T15:05:10+00:00",
-   "snippet": "Four swaps real teams made, what each one cost them, and the orchestrator I expected to replace and kept. Continue reading on Data Engineer Things »",
-   "topics": [
-    "Airflow",
-    "Architecture"
-   ]
-  },
-  {
-   "title": "Partitioning vs Clustering in BigQuery: Can your Interview Answer handle a Late Claim?",
-   "url": "https://blog.dataengineerthings.org/partitioning-vs-clustering-in-bigquery-can-your-interview-answer-handle-a-late-claim-5a54d3d8c9c3?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-28T15:04:29+00:00",
-   "snippet": "Weak, adequate, and strong answers, using a practical healthcare example Continue reading on Data Engineer Things »",
-   "topics": [
-    "SQL"
-   ]
-  },
-  {
-   "title": "Contracts only where they matter",
-   "url": "https://blog.dataengineerthings.org/contracts-only-where-they-matter-2fa65be16bdb?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-28T15:04:04+00:00",
-   "snippet": "Governance as code, part 3. Data contracts at the two places data changes hands, a gate that checks them before anything loads, and the… Continue reading on Data Engineer Things »",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
    "title": "Lessons from Getting an SPCS Native App onto the Snowflake Marketplace",
    "url": "https://medium.com/snowflake/lessons-from-getting-an-spcs-native-app-onto-the-snowflake-marketplace-6b1d1426d70c?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
@@ -265,16 +270,6 @@
     "Snowflake",
     "SQL",
     "AI"
-   ]
-  },
-  {
-   "title": "Compaction Was On. It Never Ran.",
-   "url": "https://blog.dataengineerthings.org/compaction-was-on-it-never-ran-427efdc02794?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-24T19:03:21+00:00",
-   "snippet": "Live data files per hourly partition in the battery telemetry table, read from the Iceberg manifest on November 24, 2026. Image by the author. I benchmarked my own tool against Athena and, on one table, it was up to 25 times slower. It took me a month to find…",
-   "topics": [
-    "Architecture"
    ]
   },
   {
