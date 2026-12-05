@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:29:25+00:00",
+ "updated": "2026-12-05T08:27:27+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,19 @@
   }
  ],
  "items": [
+  {
+   "title": "How to cost-effectively use warehouse AI functions in your dbt project",
+   "url": "https://docs.getdbt.com/blog/ai-function-guardrails",
+   "source": "dbt Developer Blog",
+   "date": "2026-12-04T00:00:00+00:00",
+   "snippet": "AI functions in SQL are easy to write and equally easy to overspend on. Here are four strategies to keep the bill under control.",
+   "topics": [
+    "dbt",
+    "SQL",
+    "Architecture",
+    "AI"
+   ]
+  },
   {
    "title": "The landing zone, from a partner’s upload to the warehouse",
    "url": "https://blog.dataengineerthings.org/the-landing-zone-from-a-partners-upload-to-the-warehouse-8acaff08b591?source=rss----f2ba5b8f6eb3---4",
