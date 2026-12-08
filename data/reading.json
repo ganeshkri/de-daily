@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:57:23+00:00",
+ "updated": "2026-12-08T11:16:36+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -73,12 +73,102 @@
  ],
  "items": [
   {
+   "title": "Using Snowflake Semantic Views as a Semantic Layer for Power BI",
+   "url": "https://medium.com/snowflake/using-snowflake-semantic-views-as-a-semantic-layer-for-power-bi-fb10802b43d7?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-07T17:05:30+00:00",
+   "snippet": "Photo by Vitaly Gariev on Unsplash How to build a semantic layer in Snowflake using semantic views and use it in your reporting tool and BI & Analytics platform? This builder’s guide explores how to use semantic views in Power BI and evaluates this…",
+   "topics": [
+    "Snowflake",
+    "dbt"
+   ]
+  },
+  {
+   "title": "Schema Evolution in Snowflake: How to Know When Your RAW Tables Change",
+   "url": "https://medium.com/snowflake/schema-evolution-in-snowflake-how-to-know-when-your-raw-tables-change-50abb93d72d9?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-07T17:00:41+00:00",
+   "snippet": "Sometimes the data team is the last to know that the data changed shape. An application team adds a new field to a MongoDB collection or a DynamoDB table, ships it with a normal release, and moves on. Nothing breaks in the application, so nobody thinks to…",
+   "topics": [
+    "Snowflake"
+   ]
+  },
+  {
+   "title": "Your AI Agent’s Databricks Write Balanced Every Total. It Was Still Wrong.",
+   "url": "https://blog.dataengineerthings.org/your-ai-agents-databricks-write-balanced-every-total-it-was-still-wrong-c5b0651a5a0d?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:15:43+00:00",
+   "snippet": "Three new guardrails for AI agents that write to Databricks tables, and the reader feedback behind each one Two rows moved by +10 and -10. The total still balances, and bricksentry sends the change to a person. In short: A reader moved $10 between two orders.…",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "Postgres CDC: When Newer Changes Have Older Timestamps",
+   "url": "https://blog.dataengineerthings.org/postgres-cdc-when-newer-changes-have-older-timestamps-aa11944d024e?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:15:31+00:00",
+   "snippet": "We use a bitemporal model to keep track of when a fact became effective for the business and when our data platform learned about it. I wanted to understand whether those two timestamps were also enough to reconstruct the order of changes in PostgreSQL. Our…",
+   "topics": [
+    "SQL",
+    "Architecture"
+   ]
+  },
+  {
+   "title": "Apache Iceberg v4 Column Updates Are About to Change Feature Engineering",
+   "url": "https://blog.dataengineerthings.org/apache-iceberg-v4-column-updates-are-about-to-change-feature-engineering-9551b3acd62c?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:14:59+00:00",
+   "snippet": "Efficient Column Updates in a Nutshell Apache Iceberg has two common ways to change a row in a table, and both of them work at file or row granularity. Under copy-on-write , the engine finds the data file that holds the row, rewrites the entire file with the…",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "DuckDB Ate My Cluster",
+   "url": "https://blog.dataengineerthings.org/duckdb-ate-my-cluster-970c97101a33?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:14:46+00:00",
+   "snippet": "What Atlan’s move from Spark and StarRocks to DuckDB on S3 says about when you actually need a distributed engine Every data team has had this standup. A job died overnight with an out-of-memory error, someone says “we should bump the cluster,” everyone nods,…",
+   "topics": []
+  },
+  {
+   "title": "Your Database Is Columnar. But Your Driver Isn’t",
+   "url": "https://blog.dataengineerthings.org/your-database-is-columnar-but-your-driver-isnt-3a4310448016?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:14:23+00:00",
+   "snippet": "How ADBC and Apache Arrow eliminate unnecessary row-to-column conversions in modern analytical workloads Continue reading on Data Engineer Things »",
+   "topics": []
+  },
+  {
+   "title": "AI Governance in Banking: 4 Rules for Auditing an LLM Agent in Production",
+   "url": "https://blog.dataengineerthings.org/ai-governance-in-banking-4-rules-for-auditing-an-llm-agent-in-production-b1d9c6e4fb8a?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:13:37+00:00",
+   "snippet": "Getting our AI analyst to answer questions was the easy part. Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture",
+    "AI"
+   ]
+  },
+  {
    "title": "Data Engineering Weekly #299",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
    "source": "Data Engineering Weekly",
    "date": "2026-12-07T04:31:01+00:00",
    "snippet": "The Weekly Data Engineering Newsletter",
    "topics": []
+  },
+  {
+   "title": "The plumbing is the point",
+   "url": "https://www.astronomer.io/blog/enterprise-orchestration/",
+   "source": "Astronomer Blog",
+   "date": "2026-12-07T00:00:00+00:00",
+   "snippet": "How agentic orchestration is evolving for the era of enterprise intelligence.",
+   "topics": [
+    "Airflow",
+    "AI"
+   ]
   },
   {
    "title": "How to cost-effectively use warehouse AI functions in your dbt project",
@@ -141,27 +231,6 @@
    ]
   },
   {
-   "title": "Your Stakeholders Don’t Need Real-Time (And What They Actually Ask For)",
-   "url": "https://blog.dataengineerthings.org/your-stakeholders-dont-need-real-time-2e815b9d73f1?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-02T18:36:29+00:00",
-   "snippet": "What “real-time” usually means once you ask a second question, what continuous pipelines cost when it was never needed, and a micro-batch… Continue reading on Data Engineer Things »",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
-   "title": "8 Ways to Cut Your Cloud Data Costs",
-   "url": "https://blog.dataengineerthings.org/8-ways-to-cut-your-cloud-data-costs-695fb2d1188a?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-02T18:35:58+00:00",
-   "snippet": "An 8-step guide to lowering costs by planning properly, consolidating tools, tuning compute, and reducing storage spend. Continue reading on Data Engineer Things »",
-   "topics": [
-    "Architecture",
-    "AI"
-   ]
-  },
-  {
    "title": "Snowflake Openflow and Semantic Views: User Group Notes",
    "url": "https://medium.com/snowflake/snowflake-openflow-and-semantic-views-user-group-notes-ec3261a6747f?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
@@ -169,26 +238,6 @@
    "snippet": "On 25 November, the Netherlands Snowflake User Group met at adesso. The theme was “From Data Foundation to Agentic AI on Snowflake”. Two sessions, two real cases, one argument: AI is only as good as the foundation under it. I’ll skip the recap of the evening…",
    "topics": [
     "Snowflake",
-    "AI"
-   ]
-  },
-  {
-   "title": "6 Best Voice Isolation APIs and Models for Developers Building AI Agents (2026, Tested)",
-   "url": "https://blog.dataengineerthings.org/6-best-voice-isolation-apis-and-models-for-developers-building-ai-agents-2026-tested-8c63d22cfc4f?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-01T16:06:53+00:00",
-   "snippet": "Pricing checked on November 16, 2026. Your voice agent doesn’t fail because of noise. It fails because of a second voice. Speech-to-text got very good at traffic, keyboards and air conditioning. It still has no idea which human it is supposed to listen to.…",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "How to Build a Voice AI Agent in 2026–2027: Pipecat vs LiveKit vs Vapi (Step-by-Step)",
-   "url": "https://blog.dataengineerthings.org/how-to-build-a-voice-ai-agent-in-2026-2027-pipecat-vs-livekit-vs-vapi-step-by-step-279779b6fa7b?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-01T16:06:25+00:00",
-   "snippet": "Your voice agent works in the demo. Then a real customer calls from an open-plan office. The agent hears the caller. It also hears the colleague two desks away. It answers both, stops mid-sentence, and the call goes sideways. If you’re: building your first…",
-   "topics": [
     "AI"
    ]
   },
@@ -222,16 +271,6 @@
    "topics": []
   },
   {
-   "title": "Stop Building One Pipeline Per Table: A Practical Guide to Metadata-Driven ETL",
-   "url": "https://blog.dataengineerthings.org/stop-building-one-pipeline-per-table-a-practical-guide-to-metadata-driven-etl-7089e166568d?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-30T21:12:48+00:00",
-   "snippet": "The architecture, the control tables and the trade-offs I wish someone had shown me before I hand-built my fortieth copy of the same… Continue reading on Data Engineer Things »",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
    "title": "We Sized Our Platforms for People Who Go Home at Night",
    "url": "https://medium.com/snowflake/we-sized-our-platforms-for-people-who-go-home-at-night-aab221d108bc?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
@@ -258,18 +297,6 @@
    "date": "2026-11-30T04:30:06+00:00",
    "snippet": "The Weekly Data Engineering Newsletter",
    "topics": []
-  },
-  {
-   "title": "2026 Gave Agents Write Access. 2027 Has to Check What They Write.",
-   "url": "https://blog.dataengineerthings.org/2026-gave-agents-write-access-2027-has-to-check-what-they-write-48165cfbf3e7?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-11-28T15:05:44+00:00",
-   "snippet": "Governance, multi-agent systems and agentic commerce all lead to one question data teams know well: what did this change just do to the data? At Data + AI Summit this year, agents were the topic everywhere I turned. Agents that write SQL. Agents that build…",
-   "topics": [
-    "SQL",
-    "Architecture",
-    "AI"
-   ]
   },
   {
    "title": "Lessons from Getting an SPCS Native App onto the Snowflake Marketplace",
@@ -300,30 +327,6 @@
    "date": "2026-11-24T18:59:08+00:00",
    "snippet": "Why the next evolution of data platforms needs to go beyond technical friction",
    "topics": []
-  },
-  {
-   "title": "Evaluating AI Systems in Production on Snowflake",
-   "url": "https://medium.com/snowflake/evaluating-ai-systems-in-production-on-snowflake-6fdac4f33988?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-24T15:01:05+00:00",
-   "snippet": "AI pipelines fail silently in production: prompt regression, bad inputs, hallucinated outputs, and drift. This article builds a four-stage evaluation framework using dbt and Snowflake Cortex to catch each one. Take a common example: an LLM classifies incoming…",
-   "topics": [
-    "Snowflake",
-    "dbt",
-    "Architecture",
-    "AI"
-   ]
-  },
-  {
-   "title": "Snowflake CoCo Automations: a Data-Health Email That Arrives Before Your Execs Open the Dashboard",
-   "url": "https://medium.com/snowflake/snowflake-coco-automations-a-data-health-email-that-arrives-before-your-execs-open-the-dashboard-778be870075e?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-23T22:11:01+00:00",
-   "snippet": "A scheduled, read-only agent that checks every layer behind your most-used report tiles and emails a status at 7am tl;dr A Snowflake CoCo automation is a prompt on a schedule. Snowflake runs it as a task, an agent works through the prompt with nobody…",
-   "topics": [
-    "Snowflake",
-    "AI"
-   ]
   },
   {
    "title": "The 2027 State of Data Engineering Survey is LIVE!",
@@ -941,14 +944,6 @@
    "source": "SeattleDataGuy",
    "date": "2026-08-10T16:29:34+00:00",
    "snippet": "And then punishing initiative",
-   "topics": []
-  },
-  {
-   "title": "The \"X is Dead\" Fallacy",
-   "url": "https://joereis.substack.com/p/the-x-is-dead-fallacy",
-   "source": "Joe Reis",
-   "date": "2026-08-09T14:30:36+00:00",
-   "snippet": "The Weekend Windup #41 - Cool reads, events, links, and more",
    "topics": []
   }
  ]
