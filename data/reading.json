@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:16:36+00:00",
+ "updated": "2026-12-09T11:59:19+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,37 @@
   }
  ],
  "items": [
+  {
+   "title": "AI Data Engineers will eat everybody's lunch in 2027",
+   "url": "https://blog.dataexpert.io/p/data-engineers-must-build-end-to",
+   "source": "DataExpert.io (Zach Wilson)",
+   "date": "2026-12-08T23:37:19+00:00",
+   "snippet": "Data engineers must learn AI systems in 2027. If you don't you will be left behind and wondering where your job went!",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "Snowflake Cortex Search: How It Works, and How to Run It Without Overspending",
+   "url": "https://medium.com/snowflake/snowflake-cortex-search-how-it-works-and-how-to-run-it-without-overspending-4d7e1c24b2c0?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-08T18:01:03+00:00",
+   "snippet": "1. The problem Cortex Search solves Suppose you have thousands of support tickets, contracts, product manuals, or meeting transcripts in Snowflake, and someone asks: “Which customers complained about routers dropping Wi-Fi after the firmware update?” A WHERE…",
+   "topics": [
+    "Snowflake"
+   ]
+  },
+  {
+   "title": "Three SELECTs and a Clone: Letting an Agent Repair a Snowflake Table Without Touching It",
+   "url": "https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-08T15:01:04+00:00",
+   "snippet": "I ran my open-source data agent on a real Snowflake account. Here is what it read, what it fixed, and what it refused to guess. Continue reading on Snowflake Builders Blog: Data Engineers, App Developers, AI, & Data Science »",
+   "topics": [
+    "Snowflake",
+    "AI"
+   ]
+  },
   {
    "title": "Using Snowflake Semantic Views as a Semantic Layer for Power BI",
    "url": "https://medium.com/snowflake/using-snowflake-semantic-views-as-a-semantic-layer-for-power-bi-fb10802b43d7?source=rss----34b6daafc07---4",
@@ -297,28 +328,6 @@
    "date": "2026-11-30T04:30:06+00:00",
    "snippet": "The Weekly Data Engineering Newsletter",
    "topics": []
-  },
-  {
-   "title": "Lessons from Getting an SPCS Native App onto the Snowflake Marketplace",
-   "url": "https://medium.com/snowflake/lessons-from-getting-an-spcs-native-app-onto-the-snowflake-marketplace-6b1d1426d70c?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-25T20:32:13+00:00",
-   "snippet": "The challenges I hit building an SPCS Native App and getting it listed on the Snowflake Marketplace, and how I fixed each one Most Snowflake FinOps, observability & operations insights tools start by copying your metadata out of your account. We wanted to see…",
-   "topics": [
-    "Snowflake"
-   ]
-  },
-  {
-   "title": "From scanned homeowner tax records to a governed AI agent, entirely in SQL",
-   "url": "https://medium.com/snowflake/from-scanned-homeowner-tax-records-to-a-governed-ai-agent-entirely-in-sql-8aa4b8fee8f0?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-25T20:31:05+00:00",
-   "snippet": "100% field accuracy on digital documents, 94% on scans, and a Cortex Agent on top, without the data ever leaving Snowflake. Utility efficiency programs have a targeting problem that sounds simple. You want the homes that would gain the most from…",
-   "topics": [
-    "Snowflake",
-    "SQL",
-    "AI"
-   ]
   },
   {
    "title": "We Didn’t Need a Faster Data Warehouse",
@@ -936,14 +945,6 @@
    "source": "DataExpert.io (Zach Wilson)",
    "date": "2026-08-14T20:11:45+00:00",
    "snippet": "What to learn, what to skip, and the right order to master Databricks.",
-   "topics": []
-  },
-  {
-   "title": "The Problem With Asking Employees to “Take Ownership”",
-   "url": "https://seattledataguy.substack.com/p/the-problem-with-asking-employees",
-   "source": "SeattleDataGuy",
-   "date": "2026-08-10T16:29:34+00:00",
-   "snippet": "And then punishing initiative",
    "topics": []
   }
  ]
