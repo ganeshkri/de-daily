@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:59:19+00:00",
+ "updated": "2026-12-10T14:52:08+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,86 @@
   }
  ],
  "items": [
+  {
+   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+   "url": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+   "source": "Data Engineering Weekly",
+   "date": "2026-12-10T02:03:46+00:00",
+   "snippet": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "Unity Catalog Governance in Practice: Open Standards, Real Limits, and Staying Unlocked",
+   "url": "https://blog.dataengineerthings.org/unity-catalog-governance-in-practice-open-standards-real-limits-and-staying-unlocked-61307117af22?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-09T18:55:30+00:00",
+   "snippet": "What the Databricks catalog enforces, where its rules stop, and how to test an exit path. Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "Your Spark SQL Ran Fine. The Answer Was Wrong.",
+   "url": "https://blog.dataengineerthings.org/your-spark-sql-ran-fine-the-answer-was-wrong-3b1376848a85?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-09T18:52:55+00:00",
+   "snippet": "Silent wrong answers, mid-job crashes, unreadable errors, and an open-source tool I built to catch them before the query runs. Source: Generated using AI Imagine you have built an analytics platform where analysts can write SQL to get the data they need, and…",
+   "topics": [
+    "SQL",
+    "AI"
+   ]
+  },
+  {
+   "title": "DuckDB’s Journey from Embedded to Server",
+   "url": "https://blog.dataengineerthings.org/duckdbs-journey-from-embedded-to-server-aef5b61a133b?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-09T18:52:30+00:00",
+   "snippet": "Here’s what it fixed, and what it didn’t. Continue reading on Data Engineer Things »",
+   "topics": []
+  },
+  {
+   "title": "Governed Metrics for AI Agents on Snowflake",
+   "url": "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-09T18:01:04+00:00",
+   "snippet": "Give CoCo Governed Metrics with the AtScale MCP Server When you ask an AI agent for revenue growth, it’ll scan your database and generate SQL that will return a number. But if your company’s fiscal year starts in February and the agent groups by calendar…",
+   "topics": [
+    "Snowflake",
+    "SQL",
+    "AI"
+   ]
+  },
+  {
+   "title": "How Anycast Sends Every Request to the Nearest Cloudflare Data Center",
+   "url": "https://blog.dataengineerthings.org/how-anycast-sends-every-request-to-the-nearest-cloudflare-data-center-b52e6ed0cc89?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-09T17:58:12+00:00",
+   "snippet": "Ping 1.1.1.1 from Lisbon, Nairobi and Osaka and you get a fast reply in all three cities. It's the same IP address each time, and three… Continue reading on Data Engineer Things »",
+   "topics": []
+  },
+  {
+   "title": "One Semantic View, Three Front Doors: Trusted Conversational Analytics on Snowflake",
+   "url": "https://medium.com/snowflake/one-semantic-view-three-front-doors-trusted-conversational-analytics-on-snowflake-3dea563c22d0?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-09T15:01:04+00:00",
+   "snippet": "Same question. Two numbers. Nothing warns you which one is wrong. One question, “ What was our revenue in Q3 2026? ”, answered twice. The naive semantic view returns 246,763.12. The governed one returns 164,753.30, the number finance reports. I asked an AI…",
+   "topics": [
+    "Snowflake"
+   ]
+  },
+  {
+   "title": "dbt lint is here: up to 100x faster linting in dbt v2",
+   "url": "https://docs.getdbt.com/blog/dbt-lint",
+   "source": "dbt Developer Blog",
+   "date": "2026-12-09T00:00:00+00:00",
+   "snippet": "dbt now has a built-in SQL linter that reads your existing .sqlfluff configuration and uses the same rule codes, so you don't have to rethink your conventions.",
+   "topics": [
+    "dbt",
+    "SQL"
+   ]
+  },
   {
    "title": "AI Data Engineers will eat everybody's lunch in 2027",
    "url": "https://blog.dataexpert.io/p/data-engineers-must-build-end-to",
@@ -215,42 +295,6 @@
    ]
   },
   {
-   "title": "The landing zone, from a partner’s upload to the warehouse",
-   "url": "https://blog.dataengineerthings.org/the-landing-zone-from-a-partners-upload-to-the-warehouse-8acaff08b591?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-03T13:02:15+00:00",
-   "snippet": "Governance as code, part 4. Where a partner’s file goes, who can touch it, how one upload runs the pipeline, and what happens when a… Continue reading on Data Engineer Things »",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
-   "title": "If You’re Learning Apache Spark from Scratch, Learn These 5 Things First",
-   "url": "https://blog.dataengineerthings.org/if-youre-learning-apache-spark-from-scratch-learn-these-5-things-first-5d34d3300fb9?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-03T13:01:45+00:00",
-   "snippet": "Everything else is built from here. Continue reading on Data Engineer Things »",
-   "topics": []
-  },
-  {
-   "title": "“The Data Is Wrong”: Four Steps to Build Trust in Your Data",
-   "url": "https://blog.dataengineerthings.org/the-data-is-wrong-four-steps-to-build-trust-in-your-data-114f8df41c6c?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-03T04:07:11+00:00",
-   "snippet": "Bad news doesn’t age well, and neither does bad data. Continue reading on Data Engineer Things »",
-   "topics": []
-  },
-  {
-   "title": "An Idiot’s Guide to UDFs and UDTFs in Spark",
-   "url": "https://blog.dataengineerthings.org/an-idiots-guide-to-udfs-and-udtfs-in-spark-64c1ada93828?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-03T04:06:38+00:00",
-   "snippet": "An Idiot’s Guide to UDFs and UDTFs in Apache Spark Warming into it I’ve written about Python UDFs a few times now, and every one of those posts has been about speed/performance. In this post I want to take a step back and answer which kind of function you…",
-   "topics": [
-    "Python"
-   ]
-  },
-  {
    "title": "Python Without the GIL: Snowflake Supports Free-Threaded Python 3.14t (Public Preview)",
    "url": "https://medium.com/snowflake/python-without-the-gil-snowflake-supports-free-threaded-python-3-14t-public-preview-405503ebe130?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
@@ -300,26 +344,6 @@
    "date": "2026-11-30T22:01:01+00:00",
    "snippet": "Photo by Robert Stump on Unsplash Here’s an email you’d never want to receive, let alone have your boss copied on: Yikes! The VP of Sales is right to be mad. The semantic model that produced these numbers was thoroughly and laboriously tested with help from…",
    "topics": []
-  },
-  {
-   "title": "We Sized Our Platforms for People Who Go Home at Night",
-   "url": "https://medium.com/snowflake/we-sized-our-platforms-for-people-who-go-home-at-night-aab221d108bc?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-30T20:01:02+00:00",
-   "snippet": "Agents don't sleep, don't wait for a dashboard to load, and don't notice the bill. What that does to warehouses, catalogs, and budgets, according to the vendors who are now building for it. Part 2 of the series “The Next Bottleneck”. Empty desks at 2am on one…",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "“Snowflake Registry” Means Three Different Things. Here’s the One That Changes How You Ship Models.",
-   "url": "https://medium.com/snowflake/snowflake-registry-means-three-different-things-heres-the-one-that-changes-how-you-ship-models-6b992922e25a?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-11-30T18:14:18+00:00",
-   "snippet": "A practitioner’s guide to the Snowflake Model Registry: what it is, who it’s for, and where it fits. Lately I keep hearing “we should put it in the Snowflake registry” in meetings. Then I realize half the room means something different. Snowflake actually has…",
-   "topics": [
-    "Snowflake"
-   ]
   },
   {
    "title": "Data Engineering Weekly #298",
@@ -873,14 +897,6 @@
    "source": "SeattleDataGuy",
    "date": "2026-09-05T16:08:27+00:00",
    "snippet": "Why data teams need to spend less time debating the stack and more time questioning the work",
-   "topics": []
-  },
-  {
-   "title": "Data Engineering Weekly #285",
-   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-285",
-   "source": "Data Engineering Weekly",
-   "date": "2026-08-31T02:51:19+00:00",
-   "snippet": "The Weekly Data Engineering Newsletter",
    "topics": []
   },
   {
