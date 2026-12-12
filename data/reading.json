@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:48:30+00:00",
+ "updated": "2026-12-12T15:06:14+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,25 @@
   }
  ],
  "items": [
+  {
+   "title": "The Practical Data State of Data Engineering Survey (Reminder)",
+   "url": "https://joereis.substack.com/p/the-practical-data-state-of-data",
+   "source": "Joe Reis",
+   "date": "2026-12-12T14:39:28+00:00",
+   "snippet": "In 2-3 minutes, help shape the direction of the data industry!",
+   "topics": []
+  },
+  {
+   "title": "Faster Fetches and Cold Starts: Universal Core Driver Benchmarks",
+   "url": "https://medium.com/snowflake/faster-fetches-and-cold-starts-universal-core-driver-benchmarks-ed7618004424?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-11T18:01:03+00:00",
+   "snippet": "TL;DR: Moving Snowflake’s Python, JDBC, and ODBC drivers onto one shared Rust core speeds up both cold starts and fetches. 1M-row fetch: Python takes 62% less time, JDBC 83%, and ODBC 29%. Cold start: Python takes 21% less time, JDBC 70%, and ODBC 27%.…",
+   "topics": [
+    "Snowflake",
+    "Python"
+   ]
+  },
   {
    "title": "The Grant That Revokes Itself: Snowflake Temporary Role Grants Are GA",
    "url": "https://medium.com/snowflake/the-grant-that-revokes-itself-snowflake-temporary-role-grants-are-ga-8d2105af1e32?source=rss----34b6daafc07---4",
@@ -256,17 +275,6 @@
     "SQL",
     "Architecture",
     "AI"
-   ]
-  },
-  {
-   "title": "Python Without the GIL: Snowflake Supports Free-Threaded Python 3.14t (Public Preview)",
-   "url": "https://medium.com/snowflake/python-without-the-gil-snowflake-supports-free-threaded-python-3-14t-public-preview-405503ebe130?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-02T18:54:00+00:00",
-   "snippet": "Photo by FlyD on Unsplash Python 3.14 ships a free-threaded runtime, 3.14t, without the Global Interpreter Lock. Snowflake now offers it as a runtime for Python UDFs, UDTFs, UDAFs, and stored procedures. Your Python code runs in parallel across available…",
-   "topics": [
-    "Snowflake",
-    "Python"
    ]
   },
   {
