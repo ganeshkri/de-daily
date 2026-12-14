@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:53:40+00:00",
+ "updated": "2026-12-14T14:55:24+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -13,8 +13,8 @@
   {
    "name": "SeattleDataGuy",
    "home": "https://seattledataguy.substack.com",
-   "ok": true,
-   "feed": "https://seattledataguy.substack.com/feed"
+   "ok": false,
+   "feed": null
   },
   {
    "name": "Data Engineering Weekly",
@@ -32,7 +32,7 @@
    "name": "Data Engineer Things",
    "home": "https://dataengineerthings.substack.com",
    "ok": true,
-   "feed": "https://dataengineerthings.substack.com/feed"
+   "feed": "https://medium.com/feed/data-engineer-things"
   },
   {
    "name": "Snowflake Builders Blog",
@@ -67,11 +67,19 @@
   {
    "name": "Joe Reis",
    "home": "https://joereis.substack.com",
-   "ok": true,
-   "feed": "https://joereis.substack.com/feed"
+   "ok": false,
+   "feed": null
   }
  ],
  "items": [
+  {
+   "title": "Data Engineering Weekly #300",
+   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
+   "source": "Data Engineering Weekly",
+   "date": "2026-12-14T05:48:43+00:00",
+   "snippet": "The Weekly Data Engineering Newsletter",
+   "topics": []
+  },
   {
    "title": "The Practical Data State of Data Engineering Survey (Reminder)",
    "url": "https://joereis.substack.com/p/the-practical-data-state-of-data",
@@ -123,6 +131,22 @@
    "topics": []
   },
   {
+   "title": "The right way to learn data engineering",
+   "url": "https://blog.dataengineerthings.org/the-right-way-to-learn-data-engineering-89faf8e72ea1?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-10T15:24:12+00:00",
+   "snippet": "The low-effort approach to learning anything. Continue reading on Data Engineer Things »",
+   "topics": []
+  },
+  {
+   "title": "The Metric Said Zero. The Voice Said “Dois Horas”.",
+   "url": "https://blog.dataengineerthings.org/the-metric-said-zero-the-voice-said-dois-horas-bc5c677bbaf5?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-10T15:24:05+00:00",
+   "snippet": "Twelve Portuguese clips read from digits, twelve read from words. Image by the author. I tested a text-to-speech API by transcribing its audio back and scoring the text. The score was nearly perfect, and it hid a mistake any Brazilian would hear. I had never…",
+   "topics": []
+  },
+  {
    "title": "AI Got a Voice. It Still Can’t Predict.",
    "url": "https://medium.com/snowflake/ai-got-a-voice-it-still-cant-predict-5a6d0dcf1976?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
@@ -143,6 +167,35 @@
    ]
   },
   {
+   "title": "Unity Catalog Governance in Practice: Open Standards, Real Limits, and Staying Unlocked",
+   "url": "https://blog.dataengineerthings.org/unity-catalog-governance-in-practice-open-standards-real-limits-and-staying-unlocked-61307117af22?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-09T18:55:30+00:00",
+   "snippet": "What the Databricks catalog enforces, where its rules stop, and how to test an exit path. Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "Your Spark SQL Ran Fine. The Answer Was Wrong.",
+   "url": "https://blog.dataengineerthings.org/your-spark-sql-ran-fine-the-answer-was-wrong-3b1376848a85?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-09T18:52:55+00:00",
+   "snippet": "Silent wrong answers, mid-job crashes, unreadable errors, and an open-source tool I built to catch them before the query runs. Source: Generated using AI Imagine you have built an analytics platform where analysts can write SQL to get the data they need, and…",
+   "topics": [
+    "SQL",
+    "AI"
+   ]
+  },
+  {
+   "title": "DuckDB’s Journey from Embedded to Server",
+   "url": "https://blog.dataengineerthings.org/duckdbs-journey-from-embedded-to-server-aef5b61a133b?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-09T18:52:30+00:00",
+   "snippet": "Here’s what it fixed, and what it didn’t. Continue reading on Data Engineer Things »",
+   "topics": []
+  },
+  {
    "title": "Governed Metrics for AI Agents on Snowflake",
    "url": "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
@@ -153,6 +206,14 @@
     "SQL",
     "AI"
    ]
+  },
+  {
+   "title": "How Anycast Sends Every Request to the Nearest Cloudflare Data Center",
+   "url": "https://blog.dataengineerthings.org/how-anycast-sends-every-request-to-the-nearest-cloudflare-data-center-b52e6ed0cc89?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-09T17:58:12+00:00",
+   "snippet": "Ping 1.1.1.1 from Lisbon, Nairobi and Osaka and you get a fast reply in all three cities. It's the same IP address each time, and three… Continue reading on Data Engineer Things »",
+   "topics": []
   },
   {
    "title": "One Semantic View, Three Front Doors: Trusted Conversational Analytics on Snowflake",
@@ -196,14 +257,6 @@
    ]
   },
   {
-   "title": "Data Engineer Things Newsletter - Community Spotlight Edition (December 2026)",
-   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-community-d38",
-   "source": "Data Engineer Things",
-   "date": "2026-12-08T16:02:02+00:00",
-   "snippet": "Taking the Long View: Speed is cheap, judgement isn’t.",
-   "topics": []
-  },
-  {
    "title": "Three SELECTs and a Clone: Letting an Agent Repair a Snowflake Table Without Touching It",
    "url": "https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
@@ -234,6 +287,45 @@
    "topics": [
     "Snowflake"
    ]
+  },
+  {
+   "title": "Your AI Agent’s Databricks Write Balanced Every Total. It Was Still Wrong.",
+   "url": "https://blog.dataengineerthings.org/your-ai-agents-databricks-write-balanced-every-total-it-was-still-wrong-c5b0651a5a0d?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:15:43+00:00",
+   "snippet": "Three new guardrails for AI agents that write to Databricks tables, and the reader feedback behind each one Two rows moved by +10 and -10. The total still balances, and bricksentry sends the change to a person. In short: A reader moved $10 between two orders.…",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "title": "Postgres CDC: When Newer Changes Have Older Timestamps",
+   "url": "https://blog.dataengineerthings.org/postgres-cdc-when-newer-changes-have-older-timestamps-aa11944d024e?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:15:31+00:00",
+   "snippet": "We use a bitemporal model to keep track of when a fact became effective for the business and when our data platform learned about it. I wanted to understand whether those two timestamps were also enough to reconstruct the order of changes in PostgreSQL. Our…",
+   "topics": [
+    "SQL",
+    "Architecture"
+   ]
+  },
+  {
+   "title": "Apache Iceberg v4 Column Updates Are About to Change Feature Engineering",
+   "url": "https://blog.dataengineerthings.org/apache-iceberg-v4-column-updates-are-about-to-change-feature-engineering-9551b3acd62c?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:14:59+00:00",
+   "snippet": "Efficient Column Updates in a Nutshell Apache Iceberg has two common ways to change a row in a table, and both of them work at file or row granularity. Under copy-on-write , the engine finds the data file that holds the row, rewrites the entire file with the…",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "DuckDB Ate My Cluster",
+   "url": "https://blog.dataengineerthings.org/duckdb-ate-my-cluster-970c97101a33?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-07T14:14:46+00:00",
+   "snippet": "What Atlan’s move from Spark and StarRocks to DuckDB on S3 says about when you actually need a distributed engine Every data team has had this standup. A job died overnight with an out-of-memory error, someone says “we should bump the cluster,” everyone nods,…",
+   "topics": []
   },
   {
    "title": "Data Engineering Weekly #299",
@@ -310,16 +402,6 @@
    "date": "2026-11-24T18:59:08+00:00",
    "snippet": "Why the next evolution of data platforms needs to go beyond technical friction",
    "topics": []
-  },
-  {
-   "title": "Data Engineer Things Newsletter - Data Pulse Edition (November 2026)",
-   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-data-68d",
-   "source": "Data Engineer Things",
-   "date": "2026-11-24T16:02:48+00:00",
-   "snippet": "Future of data roles, Dawn of the data intelligence engineer, Pinterest's loop engineering, Goal engineering for agents, Graph-structured entities for resolution at scale and more.",
-   "topics": [
-    "AI"
-   ]
   },
   {
    "title": "The 2027 State of Data Engineering Survey is LIVE!",
@@ -402,16 +484,6 @@
    "snippet": "Fireside chat with Barry McCardel (CEO Hex)",
    "topics": [
     "AI"
-   ]
-  },
-  {
-   "title": "Data Engineer Things Newsletter - Community Spotlight Edition (November 2026)",
-   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-community-6a0",
-   "source": "Data Engineer Things",
-   "date": "2026-11-10T16:03:05+00:00",
-   "snippet": "On building community, open-source learning and data build tool (dbt) best practices",
-   "topics": [
-    "dbt"
    ]
   },
   {
@@ -556,14 +628,6 @@
    ]
   },
   {
-   "title": "Data Engineer Things Newsletter - Data Pulse Edition (October 2026)",
-   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-data-e76",
-   "source": "Data Engineer Things",
-   "date": "2026-10-20T15:03:31+00:00",
-   "snippet": "Spotify doubling code changes with AI, Liquid Clustering vs ZOrdering vs Partitioning, Netfix’s Ontology for Observability and more",
-   "topics": []
-  },
-  {
    "title": "Data Engineering Weekly #292",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-292",
    "source": "Data Engineering Weekly",
@@ -663,16 +727,6 @@
    ]
   },
   {
-   "title": "Data Engineer Things Newsletter - Community Spotlight Edition (October 2026)",
-   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-community-55f",
-   "source": "Data Engineer Things",
-   "date": "2026-10-06T15:03:48+00:00",
-   "snippet": "On streaming systems, platform design, open source, and engineering tradeoffs.",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
    "title": "Data Engineering Weekly #290",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-290",
    "source": "Data Engineering Weekly",
@@ -758,16 +812,6 @@
    "date": "2026-09-25T17:41:04+00:00",
    "snippet": "Why “real-time” is often a business requirement that hasn’t been defined yet",
    "topics": []
-  },
-  {
-   "title": "Data Engineer Things Newsletter - Data Pulse Edition (September 2026)",
-   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-data-f15",
-   "source": "Data Engineer Things",
-   "date": "2026-09-22T15:01:18+00:00",
-   "snippet": "OpenAI's playbook for cheaper agent loops, Stripe's self-healing database fleet, Shopify's AI security harness, Apache Ossie's push for a semantic standard and more.",
-   "topics": [
-    "AI"
-   ]
   },
   {
    "title": "What Jev will do to data engineering",
@@ -874,22 +918,6 @@
    "topics": []
   },
   {
-   "title": "Data Engineer Things Newsletter - Community Spotlight Edition (September 2026)",
-   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-community-202",
-   "source": "Data Engineer Things",
-   "date": "2026-09-08T15:00:23+00:00",
-   "snippet": "On changing historical data, safe automation, and why accountability still belongs to people.",
-   "topics": []
-  },
-  {
-   "title": "Data Engineering Weekly #286",
-   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-286",
-   "source": "Data Engineering Weekly",
-   "date": "2026-09-07T00:18:06+00:00",
-   "snippet": "The Weekly Data Engineering Newsletter",
-   "topics": []
-  },
-  {
    "title": "Are Data Teams Cooked?",
    "url": "https://joereis.substack.com/p/are-data-teams-cooked",
    "source": "Joe Reis",
@@ -959,18 +987,6 @@
    "snippet": "The Weekend Windup #42 - Cool reads, events, links, and more",
    "topics": [
     "Architecture"
-   ]
-  },
-  {
-   "title": "Data Engineer Things Newsletter - Data Pulse Edition (August 2026)",
-   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-data-8c8",
-   "source": "Data Engineer Things",
-   "date": "2026-08-18T15:03:36+00:00",
-   "snippet": "Airflow’s AI-powered pipeline resilience, Uber’s data abstraction layer, Netflix’s in-house LLM serving, AI governance, and Spotify’s Random Access Parquet for faster data lake lookups",
-   "topics": [
-    "Airflow",
-    "Architecture",
-    "AI"
    ]
   }
  ]
