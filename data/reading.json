@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:55:24+00:00",
+ "updated": "2026-12-15T19:51:22+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,65 @@
   }
  ],
  "items": [
+  {
+   "title": "Unlocking Hidden Fraud Signals: How Snowflake Cortex and Chalk AI Join Warehouse Data to Payments…",
+   "url": "https://medium.com/snowflake/unlocking-hidden-fraud-signals-how-snowflake-cortex-and-chalk-ai-join-warehouse-data-to-payments-33a2672af281?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-15T15:01:05+00:00",
+   "snippet": "Unlocking Hidden Fraud Signals: How Snowflake Cortex and Chalk AI Join Warehouse Data to Payments in Real Time How Snowflake Cortex Agents and Chalk turn security logs, device telemetry, and payee events into real-time fraud features, and why that changes the…",
+   "topics": [
+    "Snowflake",
+    "SQL",
+    "AI"
+   ]
+  },
+  {
+   "title": "Snowflake Cortex Code and MCP for Data Engineering",
+   "url": "https://medium.com/snowflake/snowflake-cortex-code-and-mcp-for-data-engineering-0ab5e0e7351d?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-14T22:01:01+00:00",
+   "snippet": "Before I change a Snowflake table, I need to answer three questions. What did the requester ask for? Which pipeline owns the table? How will I prove that the change works? The answers usually live in different tools. I connected Snowflake Cortex Code (CoCo)…",
+   "topics": [
+    "Snowflake",
+    "Architecture"
+   ]
+  },
+  {
+   "title": "I Tested Snowflake Decision: Opus-Level Accuracy at Under 1 % of the Cost",
+   "url": "https://medium.com/snowflake/i-tested-snowflake-decision-opus-level-accuracy-at-under-1-of-the-cost-a9931c36da4d?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-14T20:01:02+00:00",
+   "snippet": "How it compares with Jev, Claude Haiku and AI_CLASSIFY, how much you can automate at 95 % accuracy, and how much better it got between the private and the public preview. Will GA be better still? In September my feed was full of Jev, TypeSafe’s new “decision…",
+   "topics": [
+    "Snowflake",
+    "Architecture"
+   ]
+  },
+  {
+   "title": "AI-Ready Data Starts with Metadata: Automating dbt Documentation with Snowflake Cortex AI",
+   "url": "https://medium.com/snowflake/ai-ready-data-starts-with-metadata-automating-dbt-documentation-with-snowflake-cortex-ai-b1eebd0b95a4?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-14T17:53:29+00:00",
+   "snippet": "Scenario Every business decision, compliance review and AI initiative depends on people being able to trust and understand their data. When that understanding lives only in the heads of the engineers who built the pipelines, onboarding slows, governance…",
+   "topics": [
+    "Snowflake",
+    "dbt",
+    "Architecture",
+    "AI"
+   ]
+  },
+  {
+   "title": "One Agent to Route Them All: How I Built a Multi-Domain Orchestrator Agent on Snowflake Cortex",
+   "url": "https://medium.com/snowflake/one-agent-to-route-them-all-how-i-built-a-multi-domain-orchestrator-agent-on-snowflake-cortex-d82ccc8fa878?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-14T16:51:35+00:00",
+   "snippet": "A builder’s guide to tool routing, playbook scoping, and semantic view reuse when three specialist agents become one. I had three Cortex Agents. Each one was good at its job. To keep things concrete, picture an online learning platform. One agent answered…",
+   "topics": [
+    "Snowflake",
+    "Airflow",
+    "AI"
+   ]
+  },
   {
    "title": "Data Engineering Weekly #300",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
@@ -177,6 +236,14 @@
    ]
   },
   {
+   "title": "Moving Data Used to Be the Job. Here’s What Data Engineers Own Next.",
+   "url": "https://blog.dataengineerthings.org/moving-data-used-to-be-the-job-heres-what-data-engineers-own-next-e0a7720aee3d?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-09T18:55:20+00:00",
+   "snippet": "Continue reading on Data Engineer Things »",
+   "topics": []
+  },
+  {
    "title": "Your Spark SQL Ran Fine. The Answer Was Wrong.",
    "url": "https://blog.dataengineerthings.org/your-spark-sql-ran-fine-the-answer-was-wrong-3b1376848a85?source=rss----f2ba5b8f6eb3---4",
    "source": "Data Engineer Things",
@@ -216,16 +283,6 @@
    "topics": []
   },
   {
-   "title": "One Semantic View, Three Front Doors: Trusted Conversational Analytics on Snowflake",
-   "url": "https://medium.com/snowflake/one-semantic-view-three-front-doors-trusted-conversational-analytics-on-snowflake-3dea563c22d0?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-09T15:01:04+00:00",
-   "snippet": "Same question. Two numbers. Nothing warns you which one is wrong. One question, “ What was our revenue in Q3 2026? ”, answered twice. The naive semantic view returns 246,763.12. The governed one returns 164,753.30, the number finance reports. I asked an AI…",
-   "topics": [
-    "Snowflake"
-   ]
-  },
-  {
    "title": "dbt lint is here: up to 100x faster linting in dbt v2",
    "url": "https://docs.getdbt.com/blog/dbt-lint",
    "source": "dbt Developer Blog",
@@ -244,48 +301,6 @@
    "snippet": "Data engineers must learn AI systems in 2027. If you don't you will be left behind and wondering where your job went!",
    "topics": [
     "AI"
-   ]
-  },
-  {
-   "title": "Snowflake Cortex Search: How It Works, and How to Run It Without Overspending",
-   "url": "https://medium.com/snowflake/snowflake-cortex-search-how-it-works-and-how-to-run-it-without-overspending-4d7e1c24b2c0?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-08T18:01:03+00:00",
-   "snippet": "1. The problem Cortex Search solves Suppose you have thousands of support tickets, contracts, product manuals, or meeting transcripts in Snowflake, and someone asks: “Which customers complained about routers dropping Wi-Fi after the firmware update?” A WHERE…",
-   "topics": [
-    "Snowflake"
-   ]
-  },
-  {
-   "title": "Three SELECTs and a Clone: Letting an Agent Repair a Snowflake Table Without Touching It",
-   "url": "https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-08T15:01:04+00:00",
-   "snippet": "I ran my open-source data agent on a real Snowflake account. Here is what it read, what it fixed, and what it refused to guess. Continue reading on Snowflake Builders Blog: Data Engineers, App Developers, AI, & Data Science »",
-   "topics": [
-    "Snowflake",
-    "AI"
-   ]
-  },
-  {
-   "title": "Using Snowflake Semantic Views as a Semantic Layer for Power BI",
-   "url": "https://medium.com/snowflake/using-snowflake-semantic-views-as-a-semantic-layer-for-power-bi-fb10802b43d7?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-07T17:05:30+00:00",
-   "snippet": "Photo by Vitaly Gariev on Unsplash How to build a semantic layer in Snowflake using semantic views and use it in your reporting tool and BI & Analytics platform? This builder’s guide explores how to use semantic views in Power BI and evaluates this…",
-   "topics": [
-    "Snowflake",
-    "dbt"
-   ]
-  },
-  {
-   "title": "Schema Evolution in Snowflake: How to Know When Your RAW Tables Change",
-   "url": "https://medium.com/snowflake/schema-evolution-in-snowflake-how-to-know-when-your-raw-tables-change-50abb93d72d9?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-07T17:00:41+00:00",
-   "snippet": "Sometimes the data team is the last to know that the data changed shape. An application team adds a new field to a MongoDB collection or a DynamoDB table, ships it with a normal release, and moves on. Nothing breaks in the application, so nobody thinks to…",
-   "topics": [
-    "Snowflake"
    ]
   },
   {
@@ -318,14 +333,6 @@
    "topics": [
     "Architecture"
    ]
-  },
-  {
-   "title": "DuckDB Ate My Cluster",
-   "url": "https://blog.dataengineerthings.org/duckdb-ate-my-cluster-970c97101a33?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-07T14:14:46+00:00",
-   "snippet": "What Atlan’s move from Spark and StarRocks to DuckDB on S3 says about when you actually need a distributed engine Every data team has had this standup. A job died overnight with an out-of-memory error, someone says “we should bump the cluster,” everyone nods,…",
-   "topics": []
   },
   {
    "title": "Data Engineering Weekly #299",
