@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:51:22+00:00",
+ "updated": "2026-12-16T11:56:00+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,31 @@
   }
  ],
  "items": [
+  {
+   "title": "❄️Diving deep into the Snowflake Semantic view’s verified queries❄️",
+   "url": "https://medium.com/snowflake/%EF%B8%8Fdiving-deep-into-the-snowflake-semantic-views-verified-queries-%EF%B8%8F-3376d9ec0c84?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-15T22:01:02+00:00",
+   "snippet": "Note: Lessons from evaluating a production semantic view behind a Cortex Agent. Verified queries are question-and-SQL pairs stored inside a Snowflake semantic view. Cortex Analyst treats them as trusted examples. When a user asks something similar, Analyst…",
+   "topics": [
+    "Snowflake",
+    "SQL",
+    "AI"
+   ]
+  },
+  {
+   "title": "Do You Still Need dbt Snapshots for SCD Type 2? An Honest Answer for Snowflake Teams",
+   "url": "https://medium.com/snowflake/do-you-still-need-dbt-snapshots-for-scd-type-2-an-honest-answer-for-snowflake-teams-7e5bdb41a317?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-15T20:01:01+00:00",
+   "snippet": "Dynamic Tables just got faster at SCD2. But “faster” isn’t the question that decides this. A few weeks ago I asked whether you still need Airflow for Snowflake pipelines. The most common reply I got was some version of: “Fine, but what about dbt?” So here’s…",
+   "topics": [
+    "Snowflake",
+    "dbt",
+    "Airflow",
+    "Architecture"
+   ]
+  },
   {
    "title": "Unlocking Hidden Fraud Signals: How Snowflake Cortex and Chalk AI Join Warehouse Data to Payments…",
    "url": "https://medium.com/snowflake/unlocking-hidden-fraud-signals-how-snowflake-cortex-and-chalk-ai-join-warehouse-data-to-payments-33a2672af281?source=rss----34b6daafc07---4",
@@ -206,16 +231,6 @@
    "topics": []
   },
   {
-   "title": "AI Got a Voice. It Still Can’t Predict.",
-   "url": "https://medium.com/snowflake/ai-got-a-voice-it-still-cant-predict-5a6d0dcf1976?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-10T15:01:03+00:00",
-   "snippet": "Why the predictive ML running everyday business operations went quiet, and why 2027 is when pre-trained models changes everything 1. Machine learning didn’t die. It just stepped out of the spotlight. Ever since late 2022, public discourse around AI has…",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
    "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
    "url": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
    "source": "Data Engineering Weekly",
@@ -261,18 +276,6 @@
    "date": "2026-12-09T18:52:30+00:00",
    "snippet": "Here’s what it fixed, and what it didn’t. Continue reading on Data Engineer Things »",
    "topics": []
-  },
-  {
-   "title": "Governed Metrics for AI Agents on Snowflake",
-   "url": "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-09T18:01:04+00:00",
-   "snippet": "Give CoCo Governed Metrics with the AtScale MCP Server When you ask an AI agent for revenue growth, it’ll scan your database and generate SQL that will return a number. But if your company’s fiscal year starts in February and the agent groups by calendar…",
-   "topics": [
-    "Snowflake",
-    "SQL",
-    "AI"
-   ]
   },
   {
    "title": "How Anycast Sends Every Request to the Nearest Cloudflare Data Center",
