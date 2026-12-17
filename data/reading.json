@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:56:00+00:00",
+ "updated": "2026-12-17T06:38:23+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,97 @@
   }
  ],
  "items": [
+  {
+   "title": "Native Reporting in Snowflake: Six Options",
+   "url": "https://medium.com/snowflake/native-reporting-in-snowflake-six-options-6a2e37dd7142?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-16T20:01:01+00:00",
+   "snippet": "Workspaces charts, CoWork, Dashboards 2.0, HTML reports, Streamlit and App Runtime: what each one does, when to use it, and where Tableau and Power BI still lead. For a long time, reporting on Snowflake data was the domain of tools like Tableau and Power BI.…",
+   "topics": [
+    "Snowflake"
+   ]
+  },
+  {
+   "title": "Data products, and how they change without breaking anyone",
+   "url": "https://blog.dataengineerthings.org/data-products-and-how-they-change-without-breaking-anyone-eb2417d0d7ec?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-16T18:54:12+00:00",
+   "snippet": "Governance as code, part 5. What makes a table a product, what has to be true before another team may read it, and how it changes once… Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "Introducing Real-time Mode’s Stateful Queries on Spark",
+   "url": "https://blog.dataengineerthings.org/introducing-real-time-modes-stateful-queries-on-spark-7b4a7f1c5f8b?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-16T18:53:09+00:00",
+   "snippet": "Spark 4.3 is out, and Real-time Mode does state now (!!) Spark 4.3.0 landed on PyPI and Maven Central at the end of October, and for anyone who works on streaming the headline is pretty easy to pick out of the release: Real-time Mode, which arrived in 4.1 as…",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "Bye-bye Vendor Lock-in, Part 2: Iceberg, dbt and OpenTofu Keep Cloud Billing From Trapping Me",
+   "url": "https://blog.dataengineerthings.org/bye-bye-vendor-lock-in-part-2-iceberg-dbt-and-opentofu-keep-cloud-billing-from-trapping-me-c694d755d844?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-16T18:53:00+00:00",
+   "snippet": "I moved my data platform to STACKIT this week for three cents. The data and the dbt project came along unchanged. The plumbing around them… Continue reading on Data Engineer Things »",
+   "topics": [
+    "dbt",
+    "Architecture"
+   ]
+  },
+  {
+   "title": "Sit back, relax, and enjoy the beauty of Snowflake’s HTAP",
+   "url": "https://blog.dataengineerthings.org/sit-back-relax-and-enjoy-the-beauty-of-snowflakes-htap-1a6bad74f147?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-16T18:52:45+00:00",
+   "snippet": "Things get a little interesting when we look at how Snowflake positions its Hybrid Tables — If you are building operational analytics apps where you don’t need super low latency or very large datasets, look at Hybrid Tables. So if super low latency needed in…",
+   "topics": [
+    "Snowflake"
+   ]
+  },
+  {
+   "title": "GitOps for Airflow 3: Independent Team Releases from a Shared Repository",
+   "url": "https://blog.dataengineerthings.org/gitops-for-airflow-3-independent-team-releases-from-a-shared-repository-7d449d043105?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-16T18:51:38+00:00",
+   "snippet": "As a data platform engineer, I work with data orchestrators every day, and getting code from a pull request to production safely takes a big share of that work. I have written about it before for Mage and for Databricks Jobs. This time it’s Airflow. Since I…",
+   "topics": [
+    "Airflow"
+   ]
+  },
+  {
+   "title": "Why you should STOP defaulting to the Medallion Architecture",
+   "url": "https://blog.dataengineerthings.org/why-you-should-stop-defaulting-to-the-medallion-architecture-0f3fcd71b546?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-16T18:50:59+00:00",
+   "snippet": "Introduction If you’ve worked in data professionally or even spent some time exploring the field, you’ve most certainly heard of the Medallion Architecture. For those who haven’t, it’s a popular design framework for organizing data within your Lakehouse or…",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
+   "title": "Snowflake HTTP Rules: The Hidden Risk of CREATE OR REPLACE",
+   "url": "https://medium.com/snowflake/snowflake-http-rules-the-hidden-risk-of-create-or-replace-c86e5b74f4b5?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-16T16:52:58+00:00",
+   "snippet": "I tested 20 specifications and the complete object lifecycle against a live Snowflake account. Five findings reveal why network-rule precedence, disappearing USAGE grants, and missing lifecycle tooling make HTTP rules a deployment challenge for Cortex Code…",
+   "topics": [
+    "Snowflake"
+   ]
+  },
+  {
+   "title": "Sequential Analytics Comes to Snowflake: Finding Patterns in Data",
+   "url": "https://medium.com/snowflake/sequential-analytics-comes-to-snowflake-finding-patterns-in-data-5af5c6576a96?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-16T16:42:52+00:00",
+   "snippet": "zinzu Zinzu is now available on Snowflake Marketplace as a Snowflake Native App. Consider a checkout analyst asking, “Which customers went through at least three rounds of payment failure and retry, and still hadn’t completed their purchase by the end of the…",
+   "topics": [
+    "Snowflake"
+   ]
+  },
   {
    "title": "❄️Diving deep into the Snowflake Semantic view’s verified queries❄️",
    "url": "https://medium.com/snowflake/%EF%B8%8Fdiving-deep-into-the-snowflake-semantic-views-verified-queries-%EF%B8%8F-3376d9ec0c84?source=rss----34b6daafc07---4",
@@ -173,40 +264,6 @@
    "topics": []
   },
   {
-   "title": "Faster Fetches and Cold Starts: Universal Core Driver Benchmarks",
-   "url": "https://medium.com/snowflake/faster-fetches-and-cold-starts-universal-core-driver-benchmarks-ed7618004424?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-11T18:01:03+00:00",
-   "snippet": "TL;DR: Moving Snowflake’s Python, JDBC, and ODBC drivers onto one shared Rust core speeds up both cold starts and fetches. 1M-row fetch: Python takes 62% less time, JDBC 83%, and ODBC 29%. Cold start: Python takes 21% less time, JDBC 70%, and ODBC 27%.…",
-   "topics": [
-    "Snowflake",
-    "Python"
-   ]
-  },
-  {
-   "title": "The Grant That Revokes Itself: Snowflake Temporary Role Grants Are GA",
-   "url": "https://medium.com/snowflake/the-grant-that-revokes-itself-snowflake-temporary-role-grants-are-ga-8d2105af1e32?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-11T15:01:06+00:00",
-   "snippet": "From 1 December 2026, a Snowflake role granted to a user can carry an end date. Here is why that matters more for governance than the one-line release note suggests. A role granted with an end date: the access runs out on schedule, and nobody has to revoke…",
-   "topics": [
-    "Snowflake",
-    "Architecture"
-   ]
-  },
-  {
-   "title": "Jedify Brings All Your Business Data Into Snowflake CoCo",
-   "url": "https://medium.com/snowflake/jedify-brings-all-your-business-data-into-snowflake-coco-4b3848940b0e?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-10T18:01:03+00:00",
-   "snippet": "Jedify MCP connector, now on Snowflake Marketplace, gives CoCo a single governed view of the business across Snowflake and everything outside it. Snowflake CoCo writes SQL, builds pipelines and answers questions right where the data sits in Snowflake, and…",
-   "topics": [
-    "Snowflake",
-    "SQL",
-    "Architecture"
-   ]
-  },
-  {
    "title": "What Makes a Great Tech Event? w/ Goran Cvetanovski (Data Innovation Summit, Hyperight)",
    "url": "https://joereis.substack.com/p/what-makes-a-great-tech-event-w-goran",
    "source": "Joe Reis",
@@ -259,33 +316,6 @@
    "topics": []
   },
   {
-   "title": "Your Spark SQL Ran Fine. The Answer Was Wrong.",
-   "url": "https://blog.dataengineerthings.org/your-spark-sql-ran-fine-the-answer-was-wrong-3b1376848a85?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-09T18:52:55+00:00",
-   "snippet": "Silent wrong answers, mid-job crashes, unreadable errors, and an open-source tool I built to catch them before the query runs. Source: Generated using AI Imagine you have built an analytics platform where analysts can write SQL to get the data they need, and…",
-   "topics": [
-    "SQL",
-    "AI"
-   ]
-  },
-  {
-   "title": "DuckDB’s Journey from Embedded to Server",
-   "url": "https://blog.dataengineerthings.org/duckdbs-journey-from-embedded-to-server-aef5b61a133b?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-09T18:52:30+00:00",
-   "snippet": "Here’s what it fixed, and what it didn’t. Continue reading on Data Engineer Things »",
-   "topics": []
-  },
-  {
-   "title": "How Anycast Sends Every Request to the Nearest Cloudflare Data Center",
-   "url": "https://blog.dataengineerthings.org/how-anycast-sends-every-request-to-the-nearest-cloudflare-data-center-b52e6ed0cc89?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-09T17:58:12+00:00",
-   "snippet": "Ping 1.1.1.1 from Lisbon, Nairobi and Osaka and you get a fast reply in all three cities. It's the same IP address each time, and three… Continue reading on Data Engineer Things »",
-   "topics": []
-  },
-  {
    "title": "dbt lint is here: up to 100x faster linting in dbt v2",
    "url": "https://docs.getdbt.com/blog/dbt-lint",
    "source": "dbt Developer Blog",
@@ -304,37 +334,6 @@
    "snippet": "Data engineers must learn AI systems in 2027. If you don't you will be left behind and wondering where your job went!",
    "topics": [
     "AI"
-   ]
-  },
-  {
-   "title": "Your AI Agent’s Databricks Write Balanced Every Total. It Was Still Wrong.",
-   "url": "https://blog.dataengineerthings.org/your-ai-agents-databricks-write-balanced-every-total-it-was-still-wrong-c5b0651a5a0d?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-07T14:15:43+00:00",
-   "snippet": "Three new guardrails for AI agents that write to Databricks tables, and the reader feedback behind each one Two rows moved by +10 and -10. The total still balances, and bricksentry sends the change to a person. In short: A reader moved $10 between two orders.…",
-   "topics": [
-    "AI"
-   ]
-  },
-  {
-   "title": "Postgres CDC: When Newer Changes Have Older Timestamps",
-   "url": "https://blog.dataengineerthings.org/postgres-cdc-when-newer-changes-have-older-timestamps-aa11944d024e?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-07T14:15:31+00:00",
-   "snippet": "We use a bitemporal model to keep track of when a fact became effective for the business and when our data platform learned about it. I wanted to understand whether those two timestamps were also enough to reconstruct the order of changes in PostgreSQL. Our…",
-   "topics": [
-    "SQL",
-    "Architecture"
-   ]
-  },
-  {
-   "title": "Apache Iceberg v4 Column Updates Are About to Change Feature Engineering",
-   "url": "https://blog.dataengineerthings.org/apache-iceberg-v4-column-updates-are-about-to-change-feature-engineering-9551b3acd62c?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-07T14:14:59+00:00",
-   "snippet": "Efficient Column Updates in a Nutshell Apache Iceberg has two common ways to change a row in a table, and both of them work at file or row granularity. Under copy-on-write , the engine finds the data file that holds the row, rewrites the entire file with the…",
-   "topics": [
-    "Architecture"
    ]
   },
   {
