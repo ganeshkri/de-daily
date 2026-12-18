@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:38:23+00:00",
+ "updated": "2026-12-18T05:55:11+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,17 @@
   }
  ],
  "items": [
+  {
+   "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
+   "url": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
+   "source": "Data Engineering Weekly",
+   "date": "2026-12-18T01:38:26+00:00",
+   "snippet": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
+   "topics": [
+    "Architecture",
+    "AI"
+   ]
+  },
   {
    "title": "Native Reporting in Snowflake: Six Options",
    "url": "https://medium.com/snowflake/native-reporting-in-snowflake-six-options-6a2e37dd7142?source=rss----34b6daafc07---4",
@@ -908,14 +919,6 @@
    "source": "Joe Reis",
    "date": "2026-09-15T03:34:52+00:00",
    "snippet": "Have fun in the snow! Also, not your typical data event...",
-   "topics": []
-  },
-  {
-   "title": "Data Engineering Weekly #287",
-   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-287",
-   "source": "Data Engineering Weekly",
-   "date": "2026-09-14T02:52:23+00:00",
-   "snippet": "The Weekly Data Engineering Newsletter",
    "topics": []
   },
   {
