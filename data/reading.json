@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:55:11+00:00",
+ "updated": "2026-12-19T05:44:00+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,19 @@
   }
  ],
  "items": [
+  {
+   "title": "Reimagining Media Data Engineering: How Horizon Media and Snowflake Built an Agentic Automation…",
+   "url": "https://medium.com/snowflake/reimagining-media-data-engineering-how-horizon-media-and-snowflake-built-an-agentic-automation-8dd688eba0d8?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-18T16:50:51+00:00",
+   "snippet": "A joint white paper by Horizon Media and Snowflake: a case study on automating client data onboarding with Snowflake Cortex Agents, Snowpark Container Services and dbt. Raj Padisetti and Jhonatan Espitia, Horizon Media · Mo Miah, Snowflake Summary Horizon…",
+   "topics": [
+    "Snowflake",
+    "dbt",
+    "SQL",
+    "AI"
+   ]
+  },
   {
    "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
    "url": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
@@ -243,18 +256,6 @@
     "Snowflake",
     "dbt",
     "Architecture",
-    "AI"
-   ]
-  },
-  {
-   "title": "One Agent to Route Them All: How I Built a Multi-Domain Orchestrator Agent on Snowflake Cortex",
-   "url": "https://medium.com/snowflake/one-agent-to-route-them-all-how-i-built-a-multi-domain-orchestrator-agent-on-snowflake-cortex-d82ccc8fa878?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-14T16:51:35+00:00",
-   "snippet": "A builder’s guide to tool routing, playbook scoping, and semantic view reuse when three specialist agents become one. I had three Cortex Agents. Each one was good at its job. To keep things concrete, picture an online learning platform. One agent answered…",
-   "topics": [
-    "Snowflake",
-    "Airflow",
     "AI"
    ]
   },
