@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:39:37+00:00",
+ "updated": "2026-12-21T06:20:04+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,16 @@
   }
  ],
  "items": [
+  {
+   "title": "[From the Archives] Data Engineering After AI",
+   "url": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
+   "source": "Data Engineering Weekly",
+   "date": "2026-12-21T03:11:15+00:00",
+   "snippet": "Moving Data Was Never the Point. Meaning It Is.",
+   "topics": [
+    "AI"
+   ]
+  },
   {
    "title": "Reimagining Media Data Engineering: How Horizon Media and Snowflake Built an Agentic Automation…",
    "url": "https://medium.com/snowflake/reimagining-media-data-engineering-how-horizon-media-and-snowflake-built-an-agentic-automation-8dd688eba0d8?source=rss----34b6daafc07---4",
@@ -854,14 +864,6 @@
     "Airflow",
     "AI"
    ]
-  },
-  {
-   "title": "Data Engineering Weekly #288",
-   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-288",
-   "source": "Data Engineering Weekly",
-   "date": "2026-09-21T01:09:33+00:00",
-   "snippet": "The Weekly Data Engineering Newsletter",
-   "topics": []
   },
   {
    "title": "Why Write Books These Days?",
