@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:20:04+00:00",
+ "updated": "2026-12-22T07:03:03+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -61,8 +61,8 @@
   {
    "name": "Start Data Engineering",
    "home": "https://www.startdataengineering.com",
-   "ok": false,
-   "feed": null
+   "ok": true,
+   "feed": "https://www.startdataengineering.com/index.xml"
   },
   {
    "name": "Joe Reis",
@@ -72,6 +72,17 @@
   }
  ],
  "items": [
+  {
+   "title": "Snowflake Decision + Claude Haiku: near-Sonnet accuracy for entity resolution at about 5% of the…",
+   "url": "https://medium.com/snowflake/snowflake-decision-claude-haiku-near-sonnet-accuracy-for-entity-resolution-at-about-5-of-the-fab2a69019fe?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-21T17:36:02+00:00",
+   "snippet": "Snowflake Decision + Claude Haiku: near-Sonnet accuracy for entity resolution at about 5% of the cost Benchmarked Snowflake’s typed-answer model against Claude and GLM on the identity-match pairs that rules can’t decide Photo by Marco Kaufmann on Unsplash A…",
+   "topics": [
+    "Snowflake",
+    "Architecture"
+   ]
+  },
   {
    "title": "[From the Archives] Data Engineering After AI",
    "url": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
@@ -254,19 +265,6 @@
    "topics": [
     "Snowflake",
     "Architecture"
-   ]
-  },
-  {
-   "title": "AI-Ready Data Starts with Metadata: Automating dbt Documentation with Snowflake Cortex AI",
-   "url": "https://medium.com/snowflake/ai-ready-data-starts-with-metadata-automating-dbt-documentation-with-snowflake-cortex-ai-b1eebd0b95a4?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-14T17:53:29+00:00",
-   "snippet": "Scenario Every business decision, compliance review and AI initiative depends on people being able to trust and understand their data. When that understanding lives only in the heads of the engineers who built the pipelines, onboarding slows, governance…",
-   "topics": [
-    "Snowflake",
-    "dbt",
-    "Architecture",
-    "AI"
    ]
   },
   {
@@ -845,6 +843,17 @@
    "topics": []
   },
   {
+   "title": "How to Get Better at Python as a Data Engineer With AI?",
+   "url": "https://www.startdataengineering.com/post/demonstrate-python-expertise-building-libraries/",
+   "source": "Start Data Engineering",
+   "date": "2026-09-22T16:44:14+00:00",
+   "snippet": "With drag-and-drop tools and LLM code generation, you may feel like you are falling behind in your Python skills! If you are wondering How/if you can demonstrate your Python expertise If you are losing your Python edge due to using visual tools like ADF and…",
+   "topics": [
+    "Python",
+    "AI"
+   ]
+  },
+  {
    "title": "What Jev will do to data engineering",
    "url": "https://www.astronomer.io/blog/what-jev-will-do-to-data-engineering/",
    "source": "Astronomer Blog",
@@ -852,6 +861,17 @@
    "snippet": "Pipelines have never had a good way to hold a judgment. Small models that return typed answers with a confidence change that. Here is where I think it goes.",
    "topics": [
     "Architecture"
+   ]
+  },
+  {
+   "title": "\"Do I Need to Learn Python for Data Engineering, Now That We Have AI?\"",
+   "url": "https://www.startdataengineering.com/post/do-i-need-to-learn-python-for-data-engineering/",
+   "source": "Start Data Engineering",
+   "date": "2026-09-21T20:57:40+00:00",
+   "snippet": "LLMs have gotten good at code generation. If you are wondering Is it worth spending time learning Python? What skills matter as AI gets better at syntax and repetitive tasks? About being left behind if you are reading code Then this post is for you. LLMs can…",
+   "topics": [
+    "Python",
+    "AI"
    ]
   },
   {
@@ -914,6 +934,17 @@
    "snippet": "The dbt Fusion engine is entering General Availability with a new name: dbt. This complete rewrite lays the foundations for the next decade of progress.",
    "topics": [
     "dbt"
+   ]
+  },
+  {
+   "title": "How to Be an In-Demand Data Engineer in the Age of AI",
+   "url": "https://www.startdataengineering.com/post/how-to-be-in-demand-data-engineering-in-ai-age/",
+   "source": "Start Data Engineering",
+   "date": "2026-09-15T20:57:40+00:00",
+   "snippet": "AI (& the discourse around it) is causing anxiety among data engineers. If you are anxious about The data field not existing in a few years and worried about employability Agents seemingly being able to do pipeline, architecture, etc No jobs for most people…",
+   "topics": [
+    "Architecture",
+    "AI"
    ]
   },
   {
@@ -992,16 +1023,6 @@
    "snippet": "How I’ve Seen Engineering Teams Use LLMs Over The Past Few Years",
    "topics": [
     "AI"
-   ]
-  },
-  {
-   "title": "Why Data Modeling Needs a Manifesto",
-   "url": "https://joereis.substack.com/p/why-data-modeling-needs-a-manifesto",
-   "source": "Joe Reis",
-   "date": "2026-08-23T13:34:18+00:00",
-   "snippet": "The Weekend Windup #42 - Cool reads, events, links, and more",
-   "topics": [
-    "Architecture"
    ]
   }
  ]
