@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:03:03+00:00",
+ "updated": "2026-12-23T06:33:30+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,57 @@
   }
  ],
  "items": [
+  {
+   "title": "[From the Archives] Thinking Like a Data Engineer",
+   "url": "https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
+   "source": "Data Engineering Weekly",
+   "date": "2026-12-23T04:53:20+00:00",
+   "snippet": "A Journey Beyond Code — Toward Systems, Curiosity, and Confidence",
+   "topics": []
+  },
+  {
+   "title": "Beyond English: How Sarvam AI Could Reduce the Cost of Multilingual AI",
+   "url": "https://blog.dataengineerthings.org/beyond-english-how-sarvam-ai-could-reduce-the-cost-of-multilingual-ai-e8d626a6b184?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-22T22:01:54+00:00",
+   "snippet": "I recently came across a very interesting post which resonated with my thought-process as well, a new model only matters when it solves a real problem in daily workflows — That sparked my curiosity to look beyond the buzz surrounding Sarvam AI , which was…",
+   "topics": [
+    "Architecture",
+    "AI"
+   ]
+  },
+  {
+   "title": "Too Many AI Agents? Snowflake CoWork Profiles Fix That — Part 2",
+   "url": "https://medium.com/snowflake/too-many-ai-agents-snowflake-cowork-profiles-fix-that-part-2-1e2f7aa3849d?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-22T16:45:44+00:00",
+   "snippet": "Thank you all for the amazing response to Part 1! In this second part of the series, I’ll go deeper into Snowflake CoWork profiles. We’ll look at how CoWork worked before profiles, how to create profiles step by step, and how they behave when real users ask…",
+   "topics": [
+    "Snowflake",
+    "AI"
+   ]
+  },
+  {
+   "title": "Too Many AI Agents? Snowflake CoWork Profiles Fix That — Part 1",
+   "url": "https://medium.com/snowflake/too-many-ai-agents-snowflake-cowork-profiles-fix-that-part-1-97be0627b98b?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-22T16:42:28+00:00",
+   "snippet": "One of the most exciting new features in Snowflake CoWork Admin is profiles. Snowflake CoWork is Snowflake’s AI assistant for business users. You ask it a question in plain English, such as “What was our revenue last month?” , and it answers using your…",
+   "topics": [
+    "Snowflake",
+    "AI"
+   ]
+  },
+  {
+   "title": "Your SQL Load Failed. Can You Run It Again?",
+   "url": "https://blog.dataengineerthings.org/your-sql-load-failed-can-you-run-it-again-96579be1e5c7?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-22T15:47:09+00:00",
+   "snippet": "A telecom experiment in Fabric SQL Database: idempotency, atomicity, and reconciliation. Your nightly subscriber load updates the existing records. Then it fails before the new subscribers are added. Do you simply run it again? And what will the reporting…",
+   "topics": [
+    "SQL"
+   ]
+  },
   {
    "title": "Snowflake Decision + Claude Haiku: near-Sonnet accuracy for entity resolution at about 5% of the…",
    "url": "https://medium.com/snowflake/snowflake-decision-claude-haiku-near-sonnet-accuracy-for-entity-resolution-at-about-5-of-the-fab2a69019fe?source=rss----34b6daafc07---4",
@@ -246,28 +297,6 @@
    ]
   },
   {
-   "title": "Snowflake Cortex Code and MCP for Data Engineering",
-   "url": "https://medium.com/snowflake/snowflake-cortex-code-and-mcp-for-data-engineering-0ab5e0e7351d?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-14T22:01:01+00:00",
-   "snippet": "Before I change a Snowflake table, I need to answer three questions. What did the requester ask for? Which pipeline owns the table? How will I prove that the change works? The answers usually live in different tools. I connected Snowflake Cortex Code (CoCo)…",
-   "topics": [
-    "Snowflake",
-    "Architecture"
-   ]
-  },
-  {
-   "title": "I Tested Snowflake Decision: Opus-Level Accuracy at Under 1 % of the Cost",
-   "url": "https://medium.com/snowflake/i-tested-snowflake-decision-opus-level-accuracy-at-under-1-of-the-cost-a9931c36da4d?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-14T20:01:02+00:00",
-   "snippet": "How it compares with Jev, Claude Haiku and AI_CLASSIFY, how much you can automate at 95 % accuracy, and how much better it got between the private and the public preview. Will GA be better still? In September my feed was full of Jev, TypeSafe’s new “decision…",
-   "topics": [
-    "Snowflake",
-    "Architecture"
-   ]
-  },
-  {
    "title": "Data Engineering Weekly #300",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
    "source": "Data Engineering Weekly",
@@ -316,24 +345,6 @@
    "topics": [
     "AI"
    ]
-  },
-  {
-   "title": "Unity Catalog Governance in Practice: Open Standards, Real Limits, and Staying Unlocked",
-   "url": "https://blog.dataengineerthings.org/unity-catalog-governance-in-practice-open-standards-real-limits-and-staying-unlocked-61307117af22?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-09T18:55:30+00:00",
-   "snippet": "What the Databricks catalog enforces, where its rules stop, and how to test an exit path. Continue reading on Data Engineer Things »",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
-   "title": "Moving Data Used to Be the Job. Here’s What Data Engineers Own Next.",
-   "url": "https://blog.dataengineerthings.org/moving-data-used-to-be-the-job-heres-what-data-engineers-own-next-e0a7720aee3d?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-09T18:55:20+00:00",
-   "snippet": "Continue reading on Data Engineer Things »",
-   "topics": []
   },
   {
    "title": "dbt lint is here: up to 100x faster linting in dbt v2",
@@ -816,14 +827,6 @@
    "source": "DataExpert.io (Zach Wilson)",
    "date": "2026-09-28T21:29:35+00:00",
    "snippet": "Staff engineer is the beginning of the “second” ladder in big tech.",
-   "topics": []
-  },
-  {
-   "title": "Data Engineering Weekly #289",
-   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-289",
-   "source": "Data Engineering Weekly",
-   "date": "2026-09-28T02:50:27+00:00",
-   "snippet": "The Weekly Data Engineering Newsletter",
    "topics": []
   },
   {
