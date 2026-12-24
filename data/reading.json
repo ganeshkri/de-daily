@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:33:30+00:00",
+ "updated": "2026-12-24T06:44:37+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,17 @@
   }
  ],
  "items": [
+  {
+   "title": "Salesforce Snowflake Integration: Sync Data Both Ways",
+   "url": "https://medium.com/snowflake/salesforce-snowflake-integration-sync-data-both-ways-57f2b5e41347?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-23T15:01:05+00:00",
+   "snippet": "Compare three ways of connecting Salesforce and Snowflake, then build an account health score using Dynamic Tables and push that back out again. TL;DR: Skyvia replicates Salesforce Accounts into Snowflake on a schedule. A dynamic table joins them with product…",
+   "topics": [
+    "Snowflake",
+    "SQL"
+   ]
+  },
   {
    "title": "[From the Archives] Thinking Like a Data Engineer",
    "url": "https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
@@ -282,18 +293,6 @@
     "dbt",
     "Airflow",
     "Architecture"
-   ]
-  },
-  {
-   "title": "Unlocking Hidden Fraud Signals: How Snowflake Cortex and Chalk AI Join Warehouse Data to Payments…",
-   "url": "https://medium.com/snowflake/unlocking-hidden-fraud-signals-how-snowflake-cortex-and-chalk-ai-join-warehouse-data-to-payments-33a2672af281?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-15T15:01:05+00:00",
-   "snippet": "Unlocking Hidden Fraud Signals: How Snowflake Cortex and Chalk AI Join Warehouse Data to Payments in Real Time How Snowflake Cortex Agents and Chalk turn security logs, device telemetry, and payee events into real-time fraud features, and why that changes the…",
-   "topics": [
-    "Snowflake",
-    "SQL",
-    "AI"
    ]
   },
   {
