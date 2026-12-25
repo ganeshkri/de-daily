@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:44:37+00:00",
+ "updated": "2026-12-25T06:58:39+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,35 @@
   }
  ],
  "items": [
+  {
+   "title": "Your Next Data Mart Won’t Be for Humans",
+   "url": "https://blog.dataengineerthings.org/dbt-context-engineering-turning-your-data-platform-into-an-ai-ready-knowledge-system-5b2d91772c56?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-24T21:50:40+00:00",
+   "snippet": "dbt’s new context engineering package lets data teams build governed knowledge for AI agents using the models, tests and CICD they already have AI agents don’t just need access to enterprise data. They need to understand what that data means, how it is…",
+   "topics": [
+    "dbt",
+    "AI"
+   ]
+  },
+  {
+   "title": "Your Application Works. Now Build Its First Analytics System.",
+   "url": "https://blog.dataengineerthings.org/your-application-works-now-build-its-first-analytics-system-89e064841bc2?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-24T21:50:22+00:00",
+   "snippet": "A practical framework for choosing how data moves, where it is transformed, and what happens when the workflow fails. The application is live. Customers are using it. Then someone asks for a dashboard comparing this month with last month, a weekly email, and…",
+   "topics": []
+  },
+  {
+   "title": "Defensive SQL: Preventing Bugs Before They Reach Production",
+   "url": "https://blog.dataengineerthings.org/defensive-sql-preventing-bugs-before-they-reach-production-2061f505a531?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-24T21:50:15+00:00",
+   "snippet": "When Correct SQL Produces Wrong Results The revenue dashboard had been green for three weeks when finance noticed that the monthly figure was 11% higher than the payment processor’s report. The dashboard was reporting completed order value, while finance was…",
+   "topics": [
+    "SQL"
+   ]
+  },
   {
    "title": "Salesforce Snowflake Integration: Sync Data Both Ways",
    "url": "https://medium.com/snowflake/salesforce-snowflake-integration-sync-data-both-ways-57f2b5e41347?source=rss----34b6daafc07---4",
@@ -241,16 +270,6 @@
    ]
   },
   {
-   "title": "Why you should STOP defaulting to the Medallion Architecture",
-   "url": "https://blog.dataengineerthings.org/why-you-should-stop-defaulting-to-the-medallion-architecture-0f3fcd71b546?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-16T18:50:59+00:00",
-   "snippet": "Introduction If you’ve worked in data professionally or even spent some time exploring the field, you’ve most certainly heard of the Medallion Architecture. For those who haven’t, it’s a popular design framework for organizing data within your Lakehouse or…",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
    "title": "Snowflake HTTP Rules: The Hidden Risk of CREATE OR REPLACE",
    "url": "https://medium.com/snowflake/snowflake-http-rules-the-hidden-risk-of-create-or-replace-c86e5b74f4b5?source=rss----34b6daafc07---4",
    "source": "Snowflake Builders Blog",
@@ -317,22 +336,6 @@
    "source": "Joe Reis",
    "date": "2026-12-10T15:29:05+00:00",
    "snippet": "Joe Reis Show podcast with Goran Cvetanovski (Data Innovation Summit)",
-   "topics": []
-  },
-  {
-   "title": "The right way to learn data engineering",
-   "url": "https://blog.dataengineerthings.org/the-right-way-to-learn-data-engineering-89faf8e72ea1?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-10T15:24:12+00:00",
-   "snippet": "The low-effort approach to learning anything. Continue reading on Data Engineer Things »",
-   "topics": []
-  },
-  {
-   "title": "The Metric Said Zero. The Voice Said “Dois Horas”.",
-   "url": "https://blog.dataengineerthings.org/the-metric-said-zero-the-voice-said-dois-horas-bc5c677bbaf5?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-10T15:24:05+00:00",
-   "snippet": "Twelve Portuguese clips read from digits, twelve read from words. Image by the author. I tested a text-to-speech API by transcribing its audio back and scoring the text. The score was nearly perfect, and it hid a mistake any Brazilian would hear. I had never…",
    "topics": []
   },
   {
@@ -1006,26 +1009,6 @@
    "date": "2026-08-27T13:48:54+00:00",
    "snippet": "Disaster Recovery on Azure is now generally available on Astro",
    "topics": []
-  },
-  {
-   "title": "The New Astro Runtime",
-   "url": "https://www.astronomer.io/blog/the-new-astro-runtime/",
-   "source": "Astronomer Blog",
-   "date": "2026-08-27T00:00:00+00:00",
-   "snippet": "We rebuilt Airflow's scheduler, executor, and infrastructure on Astro: 500,000 concurrent tasks, 228ms task starts, and the same DAGs you run today.",
-   "topics": [
-    "Airflow"
-   ]
-  },
-  {
-   "title": "From Vibe Coding to the AI Software Factory",
-   "url": "https://seattledataguy.substack.com/p/from-vibe-coding-to-the-ai-software",
-   "source": "SeattleDataGuy",
-   "date": "2026-08-26T22:10:01+00:00",
-   "snippet": "How I’ve Seen Engineering Teams Use LLMs Over The Past Few Years",
-   "topics": [
-    "AI"
-   ]
   }
  ]
 }
