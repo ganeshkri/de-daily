@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:58:39+00:00",
+ "updated": "2026-12-26T06:40:33+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,17 @@
   }
  ],
  "items": [
+  {
+   "title": "Where I’d Use AI Agents in a Data Engineering Architecture and Where I’d draw the line (Part -1)",
+   "url": "https://blog.dataengineerthings.org/where-id-use-ai-agents-in-a-data-engineering-architecture-and-where-i-d-draw-the-line-part-1-bc951ea7a89e?source=rss----f2ba5b8f6eb3---4",
+   "source": "Data Engineer Things",
+   "date": "2026-12-25T18:27:05+00:00",
+   "snippet": "A layer-by-layer view from Sources to Consumption, with the checks I’d want before trusting an agent’s work. Continue reading on Data Engineer Things »",
+   "topics": [
+    "Architecture",
+    "AI"
+   ]
+  },
   {
    "title": "Your Next Data Mart Won’t Be for Humans",
    "url": "https://blog.dataengineerthings.org/dbt-context-engineering-turning-your-data-platform-into-an-ai-ready-knowledge-system-5b2d91772c56?source=rss----f2ba5b8f6eb3---4",
@@ -257,16 +268,6 @@
    "snippet": "Things get a little interesting when we look at how Snowflake positions its Hybrid Tables — If you are building operational analytics apps where you don’t need super low latency or very large datasets, look at Hybrid Tables. So if super low latency needed in…",
    "topics": [
     "Snowflake"
-   ]
-  },
-  {
-   "title": "GitOps for Airflow 3: Independent Team Releases from a Shared Repository",
-   "url": "https://blog.dataengineerthings.org/gitops-for-airflow-3-independent-team-releases-from-a-shared-repository-7d449d043105?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-16T18:51:38+00:00",
-   "snippet": "As a data platform engineer, I work with data orchestrators every day, and getting code from a pull request to production safely takes a big share of that work. I have written about it before for Mage and for Databricks Jobs. This time it’s Airflow. Since I…",
-   "topics": [
-    "Airflow"
    ]
   },
   {
@@ -1000,14 +1001,6 @@
    "source": "Joe Reis",
    "date": "2026-08-30T15:18:28+00:00",
    "snippet": "The Weekend Windup #43 - Cool reads, events, links, and more",
-   "topics": []
-  },
-  {
-   "title": "How We Built Cross-Region Disaster Recovery for Astro on Azure",
-   "url": "https://www.astronomer.io/blog/how-we-built-cross-region-disaster-recovery-for-astro-on-azure/",
-   "source": "Astronomer Blog",
-   "date": "2026-08-27T13:48:54+00:00",
-   "snippet": "Disaster Recovery on Azure is now generally available on Astro",
    "topics": []
   }
  ]
