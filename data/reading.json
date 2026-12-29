@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:24:53+00:00",
+ "updated": "2026-12-29T07:41:07+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -13,8 +13,8 @@
   {
    "name": "SeattleDataGuy",
    "home": "https://seattledataguy.substack.com",
-   "ok": false,
-   "feed": null
+   "ok": true,
+   "feed": "https://seattledataguy.substack.com/feed"
   },
   {
    "name": "Data Engineering Weekly",
@@ -32,7 +32,7 @@
    "name": "Data Engineer Things",
    "home": "https://dataengineerthings.substack.com",
    "ok": true,
-   "feed": "https://medium.com/feed/data-engineer-things"
+   "feed": "https://dataengineerthings.substack.com/feed"
   },
   {
    "name": "Snowflake Builders Blog",
@@ -67,49 +67,30 @@
   {
    "name": "Joe Reis",
    "home": "https://joereis.substack.com",
-   "ok": false,
-   "feed": null
+   "ok": true,
+   "feed": "https://joereis.substack.com/feed"
   }
  ],
  "items": [
   {
-   "title": "Where I’d Use AI Agents in a Data Engineering Architecture and Where I’d draw the line (Part -1)",
-   "url": "https://blog.dataengineerthings.org/where-id-use-ai-agents-in-a-data-engineering-architecture-and-where-i-d-draw-the-line-part-1-bc951ea7a89e?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-25T18:27:05+00:00",
-   "snippet": "A layer-by-layer view from Sources to Consumption, with the checks I’d want before trusting an agent’s work. Continue reading on Data Engineer Things »",
+   "title": "Don't Get Stuck In Your Data Engineering Era",
+   "url": "https://seattledataguy.substack.com/p/dont-get-stuck-in-your-data-engineering",
+   "source": "SeattleDataGuy",
+   "date": "2026-12-29T00:52:50+00:00",
+   "snippet": "What the big data and modern data stack eras should have taught us about adopting AI",
    "topics": [
-    "Architecture",
     "AI"
    ]
   },
   {
-   "title": "Your Next Data Mart Won’t Be for Humans",
-   "url": "https://blog.dataengineerthings.org/dbt-context-engineering-turning-your-data-platform-into-an-ai-ready-knowledge-system-5b2d91772c56?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-24T21:50:40+00:00",
-   "snippet": "dbt’s new context engineering package lets data teams build governed knowledge for AI agents using the models, tests and CICD they already have AI agents don’t just need access to enterprise data. They need to understand what that data means, how it is…",
+   "title": "Fresher data, less pipeline code: Snowflake Dynamic Tables in 2026",
+   "url": "https://medium.com/snowflake/fresher-data-less-pipeline-code-snowflake-dynamic-tables-in-2026-45244fd815f6?source=rss----34b6daafc07---4",
+   "source": "Snowflake Builders Blog",
+   "date": "2026-12-28T19:16:18+00:00",
+   "snippet": "From on-the-spot loyalty rewards to analytics inside a marketing platform, here’s how customers across industries put fresher data to work with Dynamic Tables in 2026 — and what changed for the teams who build the pipelines. At Wind Creek Hospitality, a…",
    "topics": [
-    "dbt",
-    "AI"
-   ]
-  },
-  {
-   "title": "Your Application Works. Now Build Its First Analytics System.",
-   "url": "https://blog.dataengineerthings.org/your-application-works-now-build-its-first-analytics-system-89e064841bc2?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-24T21:50:22+00:00",
-   "snippet": "A practical framework for choosing how data moves, where it is transformed, and what happens when the workflow fails. The application is live. Customers are using it. Then someone asks for a dashboard comparing this month with last month, a weekly email, and…",
-   "topics": []
-  },
-  {
-   "title": "Defensive SQL: Preventing Bugs Before They Reach Production",
-   "url": "https://blog.dataengineerthings.org/defensive-sql-preventing-bugs-before-they-reach-production-2061f505a531?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-24T21:50:15+00:00",
-   "snippet": "When Correct SQL Produces Wrong Results The revenue dashboard had been green for three weeks when finance noticed that the monthly figure was 11% higher than the payment processor’s report. The dashboard was reporting completed order value, while finance was…",
-   "topics": [
-    "SQL"
+    "Snowflake",
+    "Architecture"
    ]
   },
   {
@@ -130,17 +111,6 @@
    "date": "2026-12-23T04:53:20+00:00",
    "snippet": "A Journey Beyond Code — Toward Systems, Curiosity, and Confidence",
    "topics": []
-  },
-  {
-   "title": "Beyond English: How Sarvam AI Could Reduce the Cost of Multilingual AI",
-   "url": "https://blog.dataengineerthings.org/beyond-english-how-sarvam-ai-could-reduce-the-cost-of-multilingual-ai-e8d626a6b184?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-22T22:01:54+00:00",
-   "snippet": "I recently came across a very interesting post which resonated with my thought-process as well, a new model only matters when it solves a real problem in daily workflows — That sparked my curiosity to look beyond the buzz surrounding Sarvam AI , which was…",
-   "topics": [
-    "Architecture",
-    "AI"
-   ]
   },
   {
    "title": "Too Many AI Agents? Snowflake CoWork Profiles Fix That — Part 2",
@@ -165,13 +135,14 @@
    ]
   },
   {
-   "title": "Your SQL Load Failed. Can You Run It Again?",
-   "url": "https://blog.dataengineerthings.org/your-sql-load-failed-can-you-run-it-again-96579be1e5c7?source=rss----f2ba5b8f6eb3---4",
+   "title": "Data Engineer Things Newsletter - Data Pulse Edition (December 2026)",
+   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-data-5a5",
    "source": "Data Engineer Things",
-   "date": "2026-12-22T15:47:09+00:00",
-   "snippet": "A telecom experiment in Fabric SQL Database: idempotency, atomicity, and reconciliation. Your nightly subscriber load updates the existing records. Then it fails before the new subscribers are added. Do you simply run it again? And what will the reporting…",
+   "date": "2026-12-22T16:01:59+00:00",
+   "snippet": "Building data models for AI agents, Data engineering in 2027: what's new, what endures, Airbnb’s same-day bug fix pipeline, Why you can't one-shot real data engineering and more.",
    "topics": [
-    "SQL"
+    "Architecture",
+    "AI"
    ]
   },
   {
@@ -194,6 +165,22 @@
    "topics": [
     "AI"
    ]
+  },
+  {
+   "title": "The Prediction Industrial Complex Is Broken",
+   "url": "https://joereis.substack.com/p/the-prediction-industrial-complex",
+   "source": "Joe Reis",
+   "date": "2026-12-21T01:54:40+00:00",
+   "snippet": "It’s late December, which means it’s open season for the Prediction Industrial Complex.",
+   "topics": []
+  },
+  {
+   "title": "The Senior Engineer Supply Chain is Breaking",
+   "url": "https://joereis.substack.com/p/the-senior-engineer-supply-chain",
+   "source": "Joe Reis",
+   "date": "2026-12-20T14:30:43+00:00",
+   "snippet": "The Weekend Windup #55 - Cool reads, events, links, and more",
+   "topics": []
   },
   {
    "title": "Reimagining Media Data Engineering: How Horizon Media and Snowflake Built an Agentic Automation…",
@@ -225,47 +212,6 @@
    "source": "Snowflake Builders Blog",
    "date": "2026-12-16T20:01:01+00:00",
    "snippet": "Workspaces charts, CoWork, Dashboards 2.0, HTML reports, Streamlit and App Runtime: what each one does, when to use it, and where Tableau and Power BI still lead. For a long time, reporting on Snowflake data was the domain of tools like Tableau and Power BI.…",
-   "topics": [
-    "Snowflake"
-   ]
-  },
-  {
-   "title": "Data products, and how they change without breaking anyone",
-   "url": "https://blog.dataengineerthings.org/data-products-and-how-they-change-without-breaking-anyone-eb2417d0d7ec?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-16T18:54:12+00:00",
-   "snippet": "Governance as code, part 5. What makes a table a product, what has to be true before another team may read it, and how it changes once… Continue reading on Data Engineer Things »",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
-   "title": "Introducing Real-time Mode’s Stateful Queries on Spark",
-   "url": "https://blog.dataengineerthings.org/introducing-real-time-modes-stateful-queries-on-spark-7b4a7f1c5f8b?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-16T18:53:09+00:00",
-   "snippet": "Spark 4.3 is out, and Real-time Mode does state now (!!) Spark 4.3.0 landed on PyPI and Maven Central at the end of October, and for anyone who works on streaming the headline is pretty easy to pick out of the release: Real-time Mode, which arrived in 4.1 as…",
-   "topics": [
-    "Architecture"
-   ]
-  },
-  {
-   "title": "Bye-bye Vendor Lock-in, Part 2: Iceberg, dbt and OpenTofu Keep Cloud Billing From Trapping Me",
-   "url": "https://blog.dataengineerthings.org/bye-bye-vendor-lock-in-part-2-iceberg-dbt-and-opentofu-keep-cloud-billing-from-trapping-me-c694d755d844?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-16T18:53:00+00:00",
-   "snippet": "I moved my data platform to STACKIT this week for three cents. The data and the dbt project came along unchanged. The plumbing around them… Continue reading on Data Engineer Things »",
-   "topics": [
-    "dbt",
-    "Architecture"
-   ]
-  },
-  {
-   "title": "Sit back, relax, and enjoy the beauty of Snowflake’s HTAP",
-   "url": "https://blog.dataengineerthings.org/sit-back-relax-and-enjoy-the-beauty-of-snowflakes-htap-1a6bad74f147?source=rss----f2ba5b8f6eb3---4",
-   "source": "Data Engineer Things",
-   "date": "2026-12-16T18:52:45+00:00",
-   "snippet": "Things get a little interesting when we look at how Snowflake positions its Hybrid Tables — If you are building operational analytics apps where you don’t need super low latency or very large datasets, look at Hybrid Tables. So if super low latency needed in…",
    "topics": [
     "Snowflake"
    ]
@@ -303,17 +249,12 @@
    ]
   },
   {
-   "title": "Do You Still Need dbt Snapshots for SCD Type 2? An Honest Answer for Snowflake Teams",
-   "url": "https://medium.com/snowflake/do-you-still-need-dbt-snapshots-for-scd-type-2-an-honest-answer-for-snowflake-teams-7e5bdb41a317?source=rss----34b6daafc07---4",
-   "source": "Snowflake Builders Blog",
-   "date": "2026-12-15T20:01:01+00:00",
-   "snippet": "Dynamic Tables just got faster at SCD2. But “faster” isn’t the question that decides this. A few weeks ago I asked whether you still need Airflow for Snowflake pipelines. The most common reply I got was some version of: “Fine, but what about dbt?” So here’s…",
-   "topics": [
-    "Snowflake",
-    "dbt",
-    "Airflow",
-    "Architecture"
-   ]
+   "title": "Your Data Strategy Is Not a Single Person",
+   "url": "https://seattledataguy.substack.com/p/your-data-strategy-is-not-a-single",
+   "source": "SeattleDataGuy",
+   "date": "2026-12-14T21:17:53+00:00",
+   "snippet": "Why companies still lean on hero engineers in 2027, and how to keep their work running after they leave",
+   "topics": []
   },
   {
    "title": "Data Engineering Weekly #300",
@@ -321,6 +262,14 @@
    "source": "Data Engineering Weekly",
    "date": "2026-12-14T05:48:43+00:00",
    "snippet": "The Weekly Data Engineering Newsletter",
+   "topics": []
+  },
+  {
+   "title": "The Coming Orphanware Epidemic",
+   "url": "https://joereis.substack.com/p/the-coming-orphanware-epidemic",
+   "source": "Joe Reis",
+   "date": "2026-12-13T15:41:32+00:00",
+   "snippet": "The Weekend Windup #54 - Cool reads, events, links, and more",
    "topics": []
   },
   {
@@ -369,6 +318,14 @@
    "topics": [
     "AI"
    ]
+  },
+  {
+   "title": "Data Engineer Things Newsletter - Community Spotlight Edition (December 2026)",
+   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-community-d38",
+   "source": "Data Engineer Things",
+   "date": "2026-12-08T16:02:02+00:00",
+   "snippet": "Taking the Long View: Speed is cheap, judgement isn’t.",
+   "topics": []
   },
   {
    "title": "Data Engineering Weekly #299",
@@ -445,6 +402,16 @@
    "date": "2026-11-24T18:59:08+00:00",
    "snippet": "Why the next evolution of data platforms needs to go beyond technical friction",
    "topics": []
+  },
+  {
+   "title": "Data Engineer Things Newsletter - Data Pulse Edition (November 2026)",
+   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-data-68d",
+   "source": "Data Engineer Things",
+   "date": "2026-11-24T16:02:48+00:00",
+   "snippet": "Future of data roles, Dawn of the data intelligence engineer, Pinterest's loop engineering, Goal engineering for agents, Graph-structured entities for resolution at scale and more.",
+   "topics": [
+    "AI"
+   ]
   },
   {
    "title": "The 2027 State of Data Engineering Survey is LIVE!",
@@ -527,6 +494,16 @@
    "snippet": "Fireside chat with Barry McCardel (CEO Hex)",
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "title": "Data Engineer Things Newsletter - Community Spotlight Edition (November 2026)",
+   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-community-6a0",
+   "source": "Data Engineer Things",
+   "date": "2026-11-10T16:03:05+00:00",
+   "snippet": "On building community, open-source learning and data build tool (dbt) best practices",
+   "topics": [
+    "dbt"
    ]
   },
   {
@@ -671,6 +648,14 @@
    ]
   },
   {
+   "title": "Data Engineer Things Newsletter - Data Pulse Edition (October 2026)",
+   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-data-e76",
+   "source": "Data Engineer Things",
+   "date": "2026-10-20T15:03:31+00:00",
+   "snippet": "Spotify doubling code changes with AI, Liquid Clustering vs ZOrdering vs Partitioning, Netfix’s Ontology for Observability and more",
+   "topics": []
+  },
+  {
    "title": "Data Engineering Weekly #292",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-292",
    "source": "Data Engineering Weekly",
@@ -770,6 +755,16 @@
    ]
   },
   {
+   "title": "Data Engineer Things Newsletter - Community Spotlight Edition (October 2026)",
+   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-community-55f",
+   "source": "Data Engineer Things",
+   "date": "2026-10-06T15:03:48+00:00",
+   "snippet": "On streaming systems, platform design, open source, and engineering tradeoffs.",
+   "topics": [
+    "Architecture"
+   ]
+  },
+  {
    "title": "Data Engineering Weekly #290",
    "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-290",
    "source": "Data Engineering Weekly",
@@ -853,9 +848,20 @@
    "url": "https://www.startdataengineering.com/post/demonstrate-python-expertise-building-libraries/",
    "source": "Start Data Engineering",
    "date": "2026-09-22T16:44:14+00:00",
-   "snippet": "With drag-and-drop tools and LLM code generation, you may feel like you are falling behind in your Python skills! If you are wondering How/if you can demonstrate your Python expertise If you are losing your Python edge due to using visual tools like ADF and…",
+   "snippet": "Learn how to use Python beyond standard ETL projects. You'll learn to scope projects, design systems, and use LLMs to write code.",
    "topics": [
     "Python",
+    "Architecture",
+    "AI"
+   ]
+  },
+  {
+   "title": "Data Engineer Things Newsletter - Data Pulse Edition (September 2026)",
+   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-data-f15",
+   "source": "Data Engineer Things",
+   "date": "2026-09-22T15:01:18+00:00",
+   "snippet": "OpenAI's playbook for cheaper agent loops, Stripe's self-healing database fleet, Shopify's AI security harness, Apache Ossie's push for a semantic standard and more.",
+   "topics": [
     "AI"
    ]
   },
@@ -870,14 +876,13 @@
    ]
   },
   {
-   "title": "\"Do I Need to Learn Python for Data Engineering, Now That We Have AI?\"",
+   "title": "Do I Need to Learn Python for Data Engineering, Now That We Have AI?",
    "url": "https://www.startdataengineering.com/post/do-i-need-to-learn-python-for-data-engineering/",
    "source": "Start Data Engineering",
    "date": "2026-09-21T20:57:40+00:00",
-   "snippet": "LLMs have gotten good at code generation. If you are wondering Is it worth spending time learning Python? What skills matter as AI gets better at syntax and repetitive tasks? About being left behind if you are reading code Then this post is for you. LLMs can…",
+   "snippet": "In this post, we go over what people mean by “learning to code” & why it's more important than ever in the age of AI.",
    "topics": [
-    "Python",
-    "AI"
+    "Python"
    ]
   },
   {
@@ -947,9 +952,8 @@
    "url": "https://www.startdataengineering.com/post/how-to-be-in-demand-data-engineering-in-ai-age/",
    "source": "Start Data Engineering",
    "date": "2026-09-15T20:57:40+00:00",
-   "snippet": "AI (& the discourse around it) is causing anxiety among data engineers. If you are anxious about The data field not existing in a few years and worried about employability Agents seemingly being able to do pipeline, architecture, etc No jobs for most people…",
+   "snippet": "AI has data engineers doubting our employability. In this article, I cover 3 things you can do today to increase your chances of staying in demand.",
    "topics": [
-    "Architecture",
     "AI"
    ]
   },
@@ -970,11 +974,11 @@
    "topics": []
   },
   {
-   "title": "Are Data Teams Cooked?",
-   "url": "https://joereis.substack.com/p/are-data-teams-cooked",
-   "source": "Joe Reis",
-   "date": "2026-09-06T15:16:40+00:00",
-   "snippet": "The Weekend Windup #44 - Cool reads, events, links, and more",
+   "title": "Data Engineer Things Newsletter - Community Spotlight Edition (September 2026)",
+   "url": "https://dataengineerthings.substack.com/p/data-engineer-things-newsletter-community-202",
+   "source": "Data Engineer Things",
+   "date": "2026-09-08T15:00:23+00:00",
+   "snippet": "On changing historical data, safe automation, and why accountability still belongs to people.",
    "topics": []
   },
   {
@@ -983,24 +987,6 @@
    "source": "SeattleDataGuy",
    "date": "2026-09-05T16:08:27+00:00",
    "snippet": "Why data teams need to spend less time debating the stack and more time questioning the work",
-   "topics": []
-  },
-  {
-   "title": "The Astro Runtime: Airflow re-engineered for speed and scale",
-   "url": "https://www.astronomer.io/blog/astro-airflow-re-engineered-for-speed-and-scale/",
-   "source": "Astronomer Blog",
-   "date": "2026-08-31T00:00:00+00:00",
-   "snippet": "Open-source Airflow finds ready work on a timer; Astro gets a hint. 100x lower p95 task-start latency at twice the load, on the same database and interfaces.",
-   "topics": [
-    "Airflow"
-   ]
-  },
-  {
-   "title": "Are You Still Hands-On?",
-   "url": "https://joereis.substack.com/p/are-you-still-hands-on",
-   "source": "Joe Reis",
-   "date": "2026-08-30T15:18:28+00:00",
-   "snippet": "The Weekend Windup #43 - Cool reads, events, links, and more",
    "topics": []
   }
  ]
