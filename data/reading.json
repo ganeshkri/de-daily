@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:22:53+00:00",
+ "updated": "2027-01-01T07:39:02+00:00",
  "topics": [
   "Snowflake",
   "dbt",
@@ -72,6 +72,17 @@
   }
  ],
  "items": [
+  {
+   "title": "DEW 2027 - Trends & Predictions",
+   "url": "https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions",
+   "source": "Data Engineering Weekly",
+   "date": "2026-12-31T19:15:02+00:00",
+   "snippet": "From 2026’s unforgiving AI agents to 2027’s shifts in data modeling, infrastructure, and decision engineering—a roadmap for what to learn next",
+   "topics": [
+    "Architecture",
+    "AI"
+   ]
+  },
   {
    "title": "Five Data Platform Decisions Teams Regret Going Into 2027",
    "url": "https://blog.dataengineerthings.org/five-data-platform-decisions-teams-regret-going-into-2027-572a94ef12aa?source=rss----f2ba5b8f6eb3---4",
@@ -845,14 +856,6 @@
    "topics": [
     "Airflow"
    ]
-  },
-  {
-   "title": "Thinking Like a Data Architect",
-   "url": "https://www.dataengineeringweekly.com/p/thinking-like-a-data-architect",
-   "source": "Data Engineering Weekly",
-   "date": "2026-09-30T04:17:33+00:00",
-   "snippet": "A Field guide for data leaders",
-   "topics": []
   },
   {
    "title": "Astronomer Data Engineering Benchmark",
